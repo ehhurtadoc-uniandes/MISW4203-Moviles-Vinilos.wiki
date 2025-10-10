@@ -1,6 +1,6 @@
-Inception Proyecto MISW4203-Moviles-Vinilos
+# Inception - MISW4203-Moviles-Vinilos
 
-# Integrantes del equipo
+## Integrantes del equipo
 
 | Nº | Nombre y Apellido                     | Código    | Correo                        |
 |----|---------------------------------------|-----------|-------------------------------|
@@ -10,4 +10,5 @@ Inception Proyecto MISW4203-Moviles-Vinilos
 | 4  | Juan José Restrepo Bonilla            | 202516633 | jj.restrepob1@uniandes.edu.co |
 
 ---
-Inception
+
+## Inception
