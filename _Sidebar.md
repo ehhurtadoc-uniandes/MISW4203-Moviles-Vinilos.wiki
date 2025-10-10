@@ -1,5 +1,7 @@
-### Información del grupo de trabajo
-* [Información Equipo](home)
+## Proyecto Aplicaciones Mobiles
+
+### Información Equipo de Trabajo
+* [Información Equipo de Trabajo](home)
 
 ### Inception
 * [Inception](Inception)
