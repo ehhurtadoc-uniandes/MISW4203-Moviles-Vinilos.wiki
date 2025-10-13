@@ -55,6 +55,11 @@ El tablero del repositorio del proyecto posee las columnas ToDo, Diseño, Implem
 
 Esto se puede observar en el [Proyect de Vinilos](https://github.com/users/ehhurtadoc-uniandes/projects/1)
 
+También se realizó la configuración de la Wiki del repositorio teniendo en cuenta los items solicitados como se presenta a continuación:
+
+<img width="306" height="582" alt="image" src="https://github.com/user-attachments/assets/310f44cc-80e6-46c1-a5c6-386a2fdc34e3" />
+
+
 ### Definición del _backlog_ de producto y Organización de Historias de Usuario
 
 Como parte de la fase de planificación del proyecto, se definió el _backlog_ inicial correspondiente a las historias de usuario HU01 a HU08. Para cada historia se establecieron las tareas necesarias para su desarrollo, junto con la estimación de puntos de historia y la asignación a los sprints de desarrollo correspondientes, el backlog se encuentra asignado a los springs creados en GitHub con 02 HU para el sprint 1 y 03 HU para los sprints 2 y 3, así se tiene un total del 08 HU al finalizar el curso.
