@@ -61,7 +61,7 @@ Resumen de las reuniones realizadas durante el sprint, incluyendo avances y deci
 
 ---
 
-## 🔄 Retrospectiva
+## Retrospectiva
 Espacio para reflexionar sobre el sprint, identificar logros, dificultades y oportunidades de mejora para la siguiente iteración.  
 - **Qué salió bien:**  
 - **Qué se puede mejorar:**  
