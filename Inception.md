@@ -84,7 +84,7 @@ Para su construcción se utilizo Figma, la cual facilita la creación de interfa
 
 Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/proto/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=1-73&p=f&t=373s73jUVSTNQuks-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A73)
 
-En la siguiente imagen podemos observar el proyecto en Figma, con los Wireframes creados y las interacciones del usuario que permiten navegar entre las distintas ventanas creadas.
+En la siguiente imagen podemos observar el proyecto en Figma, con los Wireframes creados y las interacciones del usuario que permiten navegar por el aplicativo.
 <img width="635" height="916" alt="image" src="https://github.com/user-attachments/assets/2e056cca-5867-496f-90ec-64bf1266ff1f" />
 
 A continuación, se presentan los Wireframes creados en Figma, para una mejor navegación se recomienda hacer uso de la herramienta en el link [Figma Navegable Vinilos](https://www.figma.com/proto/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=1-73&p=f&t=373s73jUVSTNQuks-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A73).
