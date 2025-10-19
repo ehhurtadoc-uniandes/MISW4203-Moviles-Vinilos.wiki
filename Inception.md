@@ -84,9 +84,12 @@ Para su construcción se utilizo Figma, la cual facilita la creación de interfa
 
 Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/proto/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=1-73&p=f&t=373s73jUVSTNQuks-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A73)
 
-A continuación se presentan los Wireframes creados en Figma, para una mejor navegación se recomienda hacer uso de la herramienta en el link anterior.
+En la siguiente imagen podemos observar el proyecto en Figma, con los Wireframes creados y las interacciones del usuario que permiten navegar entre las distintas ventanas creadas.
+<img width="635" height="916" alt="image" src="https://github.com/user-attachments/assets/2e056cca-5867-496f-90ec-64bf1266ff1f" />
 
-[HU01 - Consultar catalogo de albumes](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/1)
+A continuación, se presentan los Wireframes creados en Figma, para una mejor navegación se recomienda hacer uso de la herramienta en el link [Figma Navegable Vinilos](https://www.figma.com/proto/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=1-73&p=f&t=373s73jUVSTNQuks-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A73).
+
+[HU01 - Consultar catálogo de álbumes](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/1)
 * Sprint Asignado: 01
 * Personal asignado al desarrollo: Sergio Barrera y Juan Restrepo
 * Puntos de Historia asignados: 05
