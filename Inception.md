@@ -82,7 +82,7 @@ Como parte del proceso de diseño de la interfaz grafica del sistema, se elabor�
 
 Para su construcción se utilizo Figma, la cual facilita la creación de interfaces interactivas y colaborativas, además que permite agregar y asignar la navegración por botones, simulando clicks en el sistema como lo haria el usuario final.
 
-Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/design/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=0-1&t=nneC5enkCaYVsMYU-0)
+Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/proto/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=1-73&p=f&t=373s73jUVSTNQuks-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A73)
 
 A continuación se presentan los Wireframes creados en Figma, para una mejor navegación se recomienda hacer uso de la herramienta en el link anterior.
 
@@ -157,7 +157,7 @@ A continuación se presentan los Wireframes creados en Figma, para una mejor nav
 * Wireframe / Mockup:
 <img width="403" height="939" alt="image" src="https://github.com/user-attachments/assets/a0cd4342-54bf-4780-a60e-2bca31485e14" /> 
 
-Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/design/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=0-1&t=nneC5enkCaYVsMYU-0)
+Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/proto/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=1-73&p=f&t=373s73jUVSTNQuks-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A73)
 
 ---
 
