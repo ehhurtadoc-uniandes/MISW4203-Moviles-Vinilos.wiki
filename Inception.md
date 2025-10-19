@@ -86,15 +86,76 @@ Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/design/E2Ha
 
 A continuación se presentan los Wireframes creados en Figma, para una mejor navegación se recomienda hacer uso de la herramienta en el link anterior.
 
-<img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/a8f93853-49f8-4477-b27a-242ab1e37ef2" /> <img width="395" height="955" alt="image" src="https://github.com/user-attachments/assets/a3aa6ef5-c75d-4b86-97b7-c240fae9fe91" /> 
+[HU01 - Consultar catalogo de albumes](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/1)
+* Sprint Asignado: 01
+* Personal asignado al desarrollo: Sergio Barrera y Juan Restrepo
+* Puntos de Historia asignados: 05
+* Wireframe / Mockup:
+<img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/a8f93853-49f8-4477-b27a-242ab1e37ef2" /> 
 
-<img width="396" height="958" alt="image" src="https://github.com/user-attachments/assets/e0704f6e-41df-4fc0-a1be-866762549cc9" /> <img width="398" height="841" alt="image" src="https://github.com/user-attachments/assets/ce46961c-3436-4296-8100-79df2d88f606" /> 
+---
 
-<img width="403" height="939" alt="image" src="https://github.com/user-attachments/assets/a0cd4342-54bf-4780-a60e-2bca31485e14" /> <img width="396" height="833" alt="image" src="https://github.com/user-attachments/assets/1405a506-b69e-421e-83e0-3614d6e3249d" />
+[HU02 - Consultar la información detallada de un álbum](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/2)
+* Sprint Asignado: 01
+* Personal asignado al desarrollo: Edwin Hurtado y Harold Bartolo
+* Puntos de Historia asignados: 05
+* Wireframe / Mockup:
+<img width="395" height="955" alt="image" src="https://github.com/user-attachments/assets/a3aa6ef5-c75d-4b86-97b7-c240fae9fe91" />
+<img width="396" height="958" alt="image" src="https://github.com/user-attachments/assets/e0704f6e-41df-4fc0-a1be-866762549cc9" /> 
 
-<img width="398" height="857" alt="image" src="https://github.com/user-attachments/assets/b9f174d3-5ecc-4d64-b45a-84e924c8d3ca" /> <img width="395" height="935" alt="image" src="https://github.com/user-attachments/assets/059bf830-a14b-4695-b784-1e8e8eac8e9f" /> 
+---
 
-<img width="397" height="856" alt="image" src="https://github.com/user-attachments/assets/6837ca78-865d-4e58-8131-317ac783c333" /> <img width="398" height="954" alt="image" src="https://github.com/user-attachments/assets/9654b31d-f912-4264-ad62-bdfe1939bd27" />
+[HU03 - Consultar el listado de artistas](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/3)
+* Sprint Asignado: 02
+* Personal asignado al desarrollo: Sergio Barrera y Juan Restrepo
+* Puntos de Historia asignados: 05
+* Wireframe / Mockup:
+<img width="398" height="857" alt="image" src="https://github.com/user-attachments/assets/b9f174d3-5ecc-4d64-b45a-84e924c8d3ca" />
+
+---
+
+[HU04 - Consultar la información detallada de un artista](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/4)
+* Sprint Asignado: 02
+* Personal asignado al desarrollo: Edwin Hurtado
+* Puntos de Historia asignados: 03
+* Wireframe / Mockup:
+ <img width="395" height="935" alt="image" src="https://github.com/user-attachments/assets/059bf830-a14b-4695-b784-1e8e8eac8e9f" /> 
+
+---
+
+[HU05 - Consultar listado de coleccionistas](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/5)
+* Sprint Asignado: 02
+* Personal asignado al desarrollo: Harold Bartolo
+* Puntos de Historia asignados: 03
+* Wireframe / Mockup:
+<img width="397" height="856" alt="image" src="https://github.com/user-attachments/assets/6837ca78-865d-4e58-8131-317ac783c333" />
+
+---
+
+[HU06 - Consultar la información detallada de coleccionista](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/6)
+* Sprint Asignado: 03
+* Personal asignado al desarrollo: Edwin Hurtado y Harold Bartolo
+* Puntos de Historia asignados: 03
+* Wireframe / Mockup:
+<img width="398" height="954" alt="image" src="https://github.com/user-attachments/assets/9654b31d-f912-4264-ad62-bdfe1939bd27" />
+
+---
+
+[HU07 - Asociar tracks con un álbum](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/7)
+* Sprint Asignado: 03
+* Personal asignado al desarrollo: Sergio Barrera
+* Puntos de Historia asignados: 03
+* Wireframe / Mockup:
+<img width="398" height="841" alt="image" src="https://github.com/user-attachments/assets/ce46961c-3436-4296-8100-79df2d88f606" /> 
+
+---
+
+[HU08 - Comentar un álbum](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/issues/8)
+* Sprint Asignado: 03
+* Personal asignado al desarrollo: Juan Restrepo
+* Puntos de Historia asignados: 03
+* Wireframe / Mockup:
+<img width="403" height="939" alt="image" src="https://github.com/user-attachments/assets/a0cd4342-54bf-4780-a60e-2bca31485e14" /> 
 
 Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/design/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=0-1&t=nneC5enkCaYVsMYU-0)
 
