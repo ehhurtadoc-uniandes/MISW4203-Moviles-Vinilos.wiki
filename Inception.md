@@ -170,7 +170,13 @@ En el siguiente video se presenta la evidencia de la reunión del equipo corresp
 
 Link al video de la reunión: [Video reunión equipo semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EWLBD-RLZcBNi5G1X7rLK6ABVPiRLyelCS5Ja8t_3Oat5A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2xVh86)
 
+### Evidencia de la Reunión de Equipo – Semana 2
 
+En los siguientes 02 videos se presentan la evidencias de las reuniones del equipo correspondiente a la semana 2 del proyecto. Durante este encuentro se realizó la socialización y revisión de los comentarios recibidos por el equipo docente, se realizo la asignación de tareas para corregir lo solicitado referente a la configuración del repositorio con sus respectivos milestones, la definición del backlog con las historias de usuario (HU01–HU08) y sus tareas asociadas, así como la presentación del prototipo digital de media fidelidad.
+
+Link al video de la reunión martes: [Video reunión martes equipo semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/ESZFd8gbxxJGlEf9ejIkzdUBOm7LOhDrRXE1vGsdw3mcfg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=if4TZC)
+
+Link al video de la reunión sábado: [Video reunión sábado equipo semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EdAhBKZmiohDg-eN7Lseav0B3Z0syxrt1sWMkuBsm_OAYw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SNSNbq)
 
 
 
