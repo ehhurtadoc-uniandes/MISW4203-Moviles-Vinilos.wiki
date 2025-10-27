@@ -178,6 +178,37 @@ Link al video de la reunión martes: [Video reunión martes equipo semana 2](htt
 
 Link al video de la reunión sábado: [Video reunión sábado equipo semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EdAhBKZmiohDg-eN7Lseav0B3Z0syxrt1sWMkuBsm_OAYw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SNSNbq)
 
+---
+
+### Retrospectiva DAKI - Inception W3
+
+La retrospectiva **DAKI** (Drop, Add, Keep, Improve) es una herramienta que nos permite reflexionar de manera estructurada sobre cómo estamos trabajando y qué podemos hacer para mejorar.  
+El objetivo principal es aprender de la experiencia reciente y definir acciones concretas que nos ayuden a ser más eficientes, colaborativos y efectivos como equipo.
+
+Durante esta actividad, analizaremos nuestro desempeño y clasificaremos nuestras observaciones en cuatro categorías:
+
+- **Drop (Dejar):** cosas que ya no aportan valor y deberíamos abandonar.  
+- **Add (Agregar):** ideas, prácticas o herramientas nuevas que vale la pena incorporar.  
+- **Keep (Mantener):** aspectos que están funcionando bien y queremos conservar.  
+- **Improve (Mejorar):** elementos que podrían optimizarse o perfeccionarse.
+
+Esta retrospectiva busca generar un espacio abierto, participativo y constructivo, donde todas las voces sean escuchadas.  
+Más que identificar problemas, el propósito es acordar mejoras reales y sostenibles que impulsen el crecimiento del equipo.
+
+A continuación, se presenta el link de la [Retrospectiva DAKI Inception W3](https://miro.com/app/board/uXjVJ0OnB8c=/)
+
+### Valoración del grupo sobre el desarrollo del Inception
+
+Se realizó un buen trabajo en el desarrollo del Inception de las semanas 1 y 2, dado que tuvimos reuniones claras, fuimos responsables y mostramos dedicación con los compromisos adquiridos.
+
+Se evidenció un buen uso de herramientas para el desarrollo de UI/UX, ya que se creó un prototipo en Figma que permitió, de forma interactiva, visualizar la aplicación a construir. Esto resultará de gran ayuda durante el proceso de desarrollo en los Sprints 1, 2 y 3.
+
+Así mismo, reconocemos que debemos dedicar más tiempo a la planificación y evitar dejar tareas para última hora, con el fin de mantener un ritmo de trabajo más constante.
+
+Finalmente, se destaca que durante las semanas 1 y 2 fue necesario leer bastante material debido al nuevo lenguaje a aprender (Kotlin). Por ello, se debe enfocar un esfuerzo adicional en el desarrollo técnico, ya que ninguno de los integrantes del grupo cuenta con experiencia previa en este lenguaje.
+
+
+
 
 
 
