@@ -185,6 +185,8 @@ Link al video de la reunión sábado: [Video reunión sábado equipo semana 2](h
 La retrospectiva **DAKI** (Drop, Add, Keep, Improve) es una herramienta que nos permite reflexionar de manera estructurada sobre cómo estamos trabajando y qué podemos hacer para mejorar.  
 El objetivo principal es aprender de la experiencia reciente y definir acciones concretas que nos ayuden a ser más eficientes, colaborativos y efectivos como equipo.
 
+<img width="1109" height="1109" alt="image" src="https://github.com/user-attachments/assets/7952aba1-ea3a-4415-b0d5-24b24a314b0a" />
+
 Durante esta actividad, analizaremos nuestro desempeño y clasificaremos nuestras observaciones en cuatro categorías:
 
 - **Drop (Dejar):** cosas que ya no aportan valor y deberíamos abandonar.  
@@ -196,6 +198,10 @@ Esta retrospectiva busca generar un espacio abierto, participativo y constructiv
 Más que identificar problemas, el propósito es acordar mejoras reales y sostenibles que impulsen el crecimiento del equipo.
 
 A continuación, se presenta el link de la [Retrospectiva DAKI Inception W3](https://miro.com/app/board/uXjVJ0OnB8c=/)
+
+<img width="2792" height="1276" alt="image" src="https://github.com/user-attachments/assets/0846fb19-0db4-4945-8e68-513c9df31afa" />
+
+<img width="1621" height="1341" alt="image" src="https://github.com/user-attachments/assets/222f4907-3996-4dee-8a7d-83a87f5c7216" />
 
 ### Valoración del grupo sobre el desarrollo del Inception
 
