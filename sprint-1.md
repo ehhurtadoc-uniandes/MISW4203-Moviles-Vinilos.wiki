@@ -209,13 +209,12 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 
 
 ### Evidencias de la ejecución de la Estrategia de Pruebas y de las Pruebas E2E
-- Capturas de pantalla de ejecución de las pruebas para la HU01:
+- Capturas de pantalla de ejecución de las pruebas para la HU01 / Logs de consola / resultados de Espresso:
 <img width="1176" height="476" alt="image" src="https://github.com/user-attachments/assets/7ce7d6a3-fb14-4eed-8a22-dc86554f9ce0" />
 
-- Capturas de pantalla de ejecución de las pruebas para la HU02:
+- Capturas de pantalla de ejecución de las pruebas para la HU02 / Logs de consola / resultados de Espresso:
 <img width="1204" height="476" alt="image" src="https://github.com/user-attachments/assets/6e029326-fca7-44f4-9606-a3164e77c08e" />
 
-- Logs de consola / resultados de Espresso.  
 - Reporte de LINT.  
 
 ---
