@@ -245,6 +245,14 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 
 <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/621fbc52-cfa4-426c-a4f9-30f0852ef08f" /> <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/f8c4366c-e72e-41ea-829e-9a1d07bd454e" />
 
+### Adicionalmente se dejaron los accesos para las otras actividades de los futuros sprint linkeados en la barra de navegación
+
+<img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/bc86434f-f5fc-4c89-8d2c-43ba5de3975d" />
+
+### Estructura del código generado para el final del Sprint 1:
+
+<img width="435" height="923" alt="image" src="https://github.com/user-attachments/assets/f63ecfd9-d87f-4e14-9239-e8c44543120e" />
+
 ### Ejecución de análisis estático con LINT
 #### Configuración del entorno de LINT
 <img width="838" height="475" alt="image" src="https://github.com/user-attachments/assets/27d47bc1-cbe4-45bd-a895-761ea870236b" />
@@ -271,14 +279,6 @@ Project Default profile
 - Proofreading - 178 typos
 
 Como se puede evidencia NO se evidenciaron errores críticos / graves para la corrección, lo cual demuestra implementación de buenas practicas en el desarrollo.
-
-### Adicionalmente se dejaron los accesos para las otras actividades de los futuros sprint linkeados en la barra de navegación
-
-<img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/bc86434f-f5fc-4c89-8d2c-43ba5de3975d" />
-
-### Estructura del código generado para el final del Sprint 1:
-
-<img width="435" height="923" alt="image" src="https://github.com/user-attachments/assets/f63ecfd9-d87f-4e14-9239-e8c44543120e" />
 
 ### Conclusiones del Sprint
 - Las funcionalidades de catálogo y detalle de álbumes operan correctamente, cumpliendo los criterios de aceptación definidos.  
