@@ -397,7 +397,39 @@ Resumen de las reuniones realizadas durante el sprint, incluyendo avances y deci
 ---
 
 ## Retrospectiva
-Espacio para reflexionar sobre el sprint, identificar logros, dificultades y oportunidades de mejora para la siguiente iteración.  
-- **Qué salió bien:**  
-- **Qué se puede mejorar:**  
-- **Acciones a seguir:**
+
+### Retrospectiva DAKI - Inception W4
+
+La retrospectiva **DAKI** (Drop, Add, Keep, Improve) es una herramienta que nos permite reflexionar de manera estructurada sobre cómo estamos trabajando y qué podemos hacer para mejorar.  
+El objetivo principal es aprender de la experiencia reciente y definir acciones concretas que nos ayuden a ser más eficientes, colaborativos y efectivos como equipo.
+
+<img width="1109" height="1109" alt="image" src="https://github.com/user-attachments/assets/7952aba1-ea3a-4415-b0d5-24b24a314b0a" />
+
+Durante esta actividad, analizaremos nuestro desempeño y clasificaremos nuestras observaciones en cuatro categorías:
+
+- **Drop (Dejar):** cosas que ya no aportan valor y deberíamos abandonar.  
+- **Add (Agregar):** ideas, prácticas o herramientas nuevas que vale la pena incorporar.  
+- **Keep (Mantener):** aspectos que están funcionando bien y queremos conservar.  
+- **Improve (Mejorar):** elementos que podrían optimizarse o perfeccionarse.
+
+Esta retrospectiva busca generar un espacio abierto, participativo y constructivo, donde todas las voces sean escuchadas.  
+Más que identificar problemas, el propósito es acordar mejoras reales y sostenibles que impulsen el crecimiento del equipo.
+
+A continuación, se presenta el link de la [Retrospectiva DAKI Sprint 1 - W4](https://miro.com/app/board/uXjVJwhYNQ4=/)
+
+<img width="1510" height="691" alt="image" src="https://github.com/user-attachments/assets/8c293144-986f-4854-a8ca-0c2561f3ee81" />
+
+### Valoración del grupo sobre el desarrollo del Sprint 1
+
+- El equipo demuestra madurez técnica y organizacional, con buena comunicación y cumplimiento.
+- Existe autocrítica constructiva orientada a la mejora continua.
+- Se evidencia compromiso colectivo y sentido de responsabilidad compartida.
+- Nivel de satisfacción general del sprint: Alto (≈ 9/10)
+- Áreas prioritarias de mejora para el siguiente sprint: planificación anticipada, eficiencia en revisiones de PR y consolidación de herramientas.
+
+### Conclusiones de la retrospectiva del Sprint 1
+
+- El equipo identificó la necesidad de optimizar la gestión del tiempo y centralizar herramientas para mantener el enfoque.
+- Se busca agregar valor estético y técnico al producto, reforzando la experiencia visual y el flujo de trabajo.
+- El equipo se valora como colaborativo, responsable y bien coordinado, lo que genera un entorno de trabajo positivo.
+- Se apuntará a mejorar la planificación, simplificación de procesos y anticipación de integraciones.
