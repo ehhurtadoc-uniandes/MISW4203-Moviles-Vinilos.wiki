@@ -38,12 +38,12 @@
     - [Resumen de Ejecución](#resumen-de-ejecución)
     - [Cobertura de Pruebas](#cobertura-de-pruebas)
     - [Evidencias de la ejecución de la Estrategia de Pruebas y de las Pruebas E2E](#evidencias-de-la-ejecución-de-la-estrategia-de-pruebas-y-de-las-pruebas-e2e)
-  - [13. Resultados del Sprint](#13-resultados-del-sprint)
-    - [Archivo APK instalable](#archivo-apk-instalable)
-    - [Release del sprint 1](#release-del-sprint-1)
-    - [Resumen del Sprint 1](#resumen-del-sprint-1)
-    - [Screenshots y evidencias finales](#screenshot-de-la-implementación-final-del-hu01---consultar-catálogo-de-álbumes---corriendo-en-el-emulador-de-android-studio)
-    - [Conclusiones del Sprint](#conclusiones-del-sprint)
+- [Resultados del Sprint](#resultados-del-sprint)
+  - [Archivo APK instalable](#archivo-apk-instalable)
+  - [Release del sprint 1](#release-del-sprint-1)
+  - [Resumen del Sprint 1](#resumen-del-sprint-1)
+  - [Screenshots y evidencias finales](#screenshot-de-la-implementación-final-del-hu01---consultar-catálogo-de-álbumes---corriendo-en-el-emulador-de-android-studio)
+  - [Conclusiones del Sprint](#conclusiones-del-sprint)
 - [Historias de Usuario de la Iteración](#historias-de-usuario-de-la-iteración)
 - [Reuniones](#reuniones)
 - [Retrospectiva](#retrospectiva)
@@ -301,7 +301,7 @@ Como se puede evidencia NO se evidenciaron errores críticos / graves para la co
 
 ---
 
-## 13. Resultados del Sprint
+## Resultados del Sprint
 
 ### Archivo APK instalable
 
