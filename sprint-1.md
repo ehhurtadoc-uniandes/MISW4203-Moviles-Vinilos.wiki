@@ -107,9 +107,66 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 
 ---
 
-## 6. Escenarios de Prueba creados por HU
+## 6. Recursos Disponibles
 
-### HU01 – Consultar Catálogo de Álbumes
+| Tipo            | Descripción                                        | Restricciones                    |
+|-----------------|----------------------------------------------------|----------------------------------|
+| Humanos         | 4 desarrolladores (2 por HU + soporte entre pares) | Ejecución local, sin QA dedicado |
+| Computacionales | Equipos locales con Android Studio y emuladores    | Sin infraestructura cloud        |
+| Económicos      | No aplica                                          | Ejecución y análisis local       |
+
+**El compañero Harold Bartolo realizó la instalación de un servidor en la Web con el BackEnd entregado, de forma que la app se puede instalar en dispositivos móviles y mediante conexión a internet se puede realizar la ejecución del App sin problema.**
+
+---
+
+## 7. Cronograma de Ejecución – Sprint 1 (2 semanas)
+
+| Semana   | Actividades Principales                                                                             |
+|----------|-----------------------------------------------------------------------------------------------------|
+| Semana 1 | Configuración de entorno, ejecución de LINT, diseño de pruebas y automatización E2E HU01.           |
+| Semana 2 | Ejecución de pruebas E2E HU02, consolidación de resultados, registro de hallazgos y reporte final.  |
+
+---
+
+## 8. Productos Esperados
+- Suite automatizada de pruebas E2E en Espresso ejecutada sobre las HU01 y HU02.  
+- Reporte de resultados de ejecución (casos exitosos, fallidos, evidencias visuales).  
+- Reporte de hallazgos y defectos encontrados.  
+- Informe de validación estática (LINT).  
+- Documento de cierre del Sprint con resumen de cobertura y calidad del producto (Este Wiki).
+
+---
+
+## 9. Criterios de Aceptación
+- Se considera que las pruebas del sprint están completadas cuando:
+  - Todos los casos E2E definidos se ejecutan exitosamente sin generar errores.  
+  - No existen defectos críticos pendientes.  
+  - El reporte de LINT no contiene errores de severidad alta.  
+
+---
+
+## 10. Control y Monitoreo
+- Seguimiento mediante repositorio Git y tableros colaborativos (GitHub Projects) en la issue.  
+- Registro de defectos en Issues con vínculo a la HU correspondiente.  
+- Revisión de resultados y evidencias al cierre de cada sprint.  
+
+---
+
+## 11. Riesgos y Mitigación
+
+| Riesgo                                    | Impacto | Mitigación                                                       |
+|-------------------------------------------|---------|------------------------------------------------------------------|
+| Fallos en el entorno de emulación Android | Medio   | Uso de emuladores iguales y backup de configuración.             |
+| Falta de cobertura en algunos flujos      | Medio   | Revisión entre pares y ejecución manual complementaria.          |
+| Limitaciones de tiempo (sprint corto)     | Alto    | Priorización de casos críticos E2E y automatización incremental. |
+
+---
+
+## 12. Resultados de las Pruebas
+
+### Escenarios de Prueba E2E creados por cada HU
+
+#### HU01 – Consultar Catálogo de Álbumes
 
 | Nombre de la prueba                                              | Descripción      |
 |------------------------------------------------------------------|------------------|
@@ -123,9 +180,13 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 | `testConsultarCatalogoAlbums_VerificaQueSeVisualizenDatosDelAlbum` | Comprueba que cada tarjeta de álbum muestre la información esencial (nombre, artista, imagen). |
 | `testConsultarCatalogoAlbums_VerificaQueSeCargueLaListaDeAlbums` | Valida que la lista completa de álbumes se cargue correctamente desde la fuente de datos. |
 
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU01 [Resultados E2E HU01](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/ET_Uih17u1RKrt8khDKMj_oBcoIRHx_Ntgj5_Qm5EFUcrA?e=IvTD2W)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU01](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EWwTUjncYTBFn4YuZ8RuqTQBXrR5EE0cpjp8C-7OsBDGkw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BFp3ri)
+
 ---
 
-### HU02 – Consultar Detalle de un Álbum
+#### HU02 – Consultar Detalle de un Álbum
 
 | Nombre de la prueba                                              | Descripción      |
 |------------------------------------------------------------------|------------------|
@@ -140,64 +201,9 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 | `testConsultarDetalleAlbum_NavegacionDesdeListaAlDetalle`        | Valida que al seleccionar un álbum en la lista se abra correctamente su vista detallada. |
 | `testConsultarDetalleAlbum_VerificaMenuNavegacionInferiorVisible` | Verifica que el menú de navegación inferior permanezca visible en la pantalla de detalle. |
 
----
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU02 [Resultados E2E HU02](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/EWBe7wUarvFBlE-FDUzu54sBIjcRXEHUJQOl0HC-MAR2Ww?e=v6whbh)
 
-## 7. Recursos Disponibles
-
-| Tipo            | Descripción                                        | Restricciones                    |
-|-----------------|----------------------------------------------------|----------------------------------|
-| Humanos         | 4 desarrolladores (2 por HU + soporte entre pares) | Ejecución local, sin QA dedicado |
-| Computacionales | Equipos locales con Android Studio y emuladores    | Sin infraestructura cloud        |
-| Económicos      | No aplica                                          | Ejecución y análisis local       |
-
-**El compañero Harold Bartolo realizó la instalación de un servidor en la Web con el BackEnd entregado, de forma que la app se puede instalar en dispositivos móviles y mediante conexión a internet se puede realizar la ejecución del App sin problema.**
-
----
-
-## 8. Cronograma de Ejecución – Sprint 1 (2 semanas)
-
-| Semana   | Actividades Principales                                                                             |
-|----------|-----------------------------------------------------------------------------------------------------|
-| Semana 1 | Configuración de entorno, ejecución de LINT, diseño de pruebas y automatización E2E HU01.           |
-| Semana 2 | Ejecución de pruebas E2E HU02, consolidación de resultados, registro de hallazgos y reporte final.  |
-
----
-
-## 9. Productos Esperados
-- Suite automatizada de pruebas E2E en Espresso ejecutada sobre las HU01 y HU02.  
-- Reporte de resultados de ejecución (casos exitosos, fallidos, evidencias visuales).  
-- Reporte de hallazgos y defectos encontrados.  
-- Informe de validación estática (LINT).  
-- Documento de cierre del Sprint con resumen de cobertura y calidad del producto (Este Wiki).
-
----
-
-## 10. Criterios de Aceptación
-- Se considera que las pruebas del sprint están completadas cuando:
-  - Todos los casos E2E definidos se ejecutan exitosamente sin generar errores.  
-  - No existen defectos críticos pendientes.  
-  - El reporte de LINT no contiene errores de severidad alta.  
-
----
-
-## 11. Control y Monitoreo
-- Seguimiento mediante repositorio Git y tableros colaborativos (GitHub Projects) en la issue.  
-- Registro de defectos en Issues con vínculo a la HU correspondiente.  
-- Revisión de resultados y evidencias al cierre de cada sprint.  
-
----
-
-## 12. Riesgos y Mitigación
-
-| Riesgo                                    | Impacto | Mitigación                                                       |
-|-------------------------------------------|---------|------------------------------------------------------------------|
-| Fallos en el entorno de emulación Android | Medio   | Uso de emuladores iguales y backup de configuración.             |
-| Falta de cobertura en algunos flujos      | Medio   | Revisión entre pares y ejecución manual complementaria.          |
-| Limitaciones de tiempo (sprint corto)     | Alto    | Priorización de casos críticos E2E y automatización incremental. |
-
----
-
-## 13. Resultados de las Pruebas
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU02](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EY9utcKD_4RDvMmQoXFOJUEBOODQaAwQR55dX9-oR4ykcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9ssPfH)
 
 ### Resumen de Ejecución
 | HU   | Total de Pruebas | Exitosas | Fallidas | Observaciones |
@@ -205,20 +211,26 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 | HU01 | 9                | 9        | 0        | Todas las pruebas de catálogo son ejecutadas correctamente; interfaz y navegación verificadas. |
 | HU02 | 10               | 10       | 0        | Las pruebas del detalle del álbum se ejecutaron sin errores; validaciones de contenido y navegación exitosas. |
 
-
 ### Cobertura de Pruebas
 - Total de casos ejecutados: 19  
 - Porcentaje de éxito: 100%  
 - Defectos críticos detectados: 0  
 - Defectos menores: 0  
 
-
 ### Evidencias de la ejecución de la Estrategia de Pruebas y de las Pruebas E2E
 - Capturas de pantalla de ejecución de las pruebas para la HU01 / Logs de consola / resultados de Espresso:
 <img width="1176" height="476" alt="image" src="https://github.com/user-attachments/assets/7ce7d6a3-fb14-4eed-8a22-dc86554f9ce0" />
 
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU01 [Resultados E2E HU01](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/ET_Uih17u1RKrt8khDKMj_oBcoIRHx_Ntgj5_Qm5EFUcrA?e=IvTD2W)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU01](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EWwTUjncYTBFn4YuZ8RuqTQBXrR5EE0cpjp8C-7OsBDGkw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BFp3ri)
+
 - Capturas de pantalla de ejecución de las pruebas para la HU02 / Logs de consola / resultados de Espresso:
 <img width="1204" height="476" alt="image" src="https://github.com/user-attachments/assets/6e029326-fca7-44f4-9606-a3164e77c08e" />
+
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU02 [Resultados E2E HU02](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/EWBe7wUarvFBlE-FDUzu54sBIjcRXEHUJQOl0HC-MAR2Ww?e=v6whbh)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU02](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EY9utcKD_4RDvMmQoXFOJUEBOODQaAwQR55dX9-oR4ykcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9ssPfH)
 
 - Reporte de LINT.  
 
@@ -278,6 +290,23 @@ Como se puede evidencia NO se evidenciaron errores críticos / graves para la co
 ### Estructura del código generado para el final del Sprint 1:
 
 <img width="435" height="923" alt="image" src="https://github.com/user-attachments/assets/f63ecfd9-d87f-4e14-9239-e8c44543120e" />
+
+### Información del App desde el Emulador
+
+<img width="576" height="758" alt="image" src="https://github.com/user-attachments/assets/2c4fa1d4-07de-4c48-8843-129075591f72" />
+
+Se evidencia que el App Vinilos ocupa 22.77 MB de espacio en disco del celular.
+
+<img width="309" height="680" alt="image" src="https://github.com/user-attachments/assets/bff67f85-2976-4d79-8e99-5470b4260f67" />
+
+La descripción de este peso es:
+
+- App Size: 18.71 MB
+- User Data: 53.25 kB
+- Cache: 4.00 MB
+- Total: 22.77 MB
+
+Por tanto, es una aplicación bastante ligera en cuanto a tamaño en disco.
 
 ### Conclusiones del Sprint
 - Las funcionalidades de catálogo y detalle de álbumes operan correctamente, cumpliendo los criterios de aceptación definidos.  
