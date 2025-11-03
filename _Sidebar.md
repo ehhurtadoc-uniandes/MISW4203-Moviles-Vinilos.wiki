@@ -19,3 +19,5 @@
 * [Backlog](https://github.com/users/ehhurtadoc-uniandes/projects/1/views/1)
 * [Roadmap](https://github.com/users/ehhurtadoc-uniandes/projects/1/views/4)
 * [Wireframe](https://www.figma.com/design/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=0-1&p=f&t=6tHfdYrRuXKdQppv-0)
+* [Arquitectura](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/wiki/Arquitectura)
+
