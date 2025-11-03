@@ -194,7 +194,7 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 
 ## 13. Resultados de las Pruebas
 
-### 🧾 Resumen de Ejecución
+### Resumen de Ejecución
 | HU   | Total de Pruebas | Exitosas | Fallidas | Observaciones |
 |------|------------------|----------|----------|----------------|
 | HU01 | 9                | 9        | 0        | Todas las pruebas de catálogo son ejecutadas correctamente; interfaz y navegación verificadas. |
