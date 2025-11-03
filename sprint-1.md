@@ -245,6 +245,32 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 
 <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/621fbc52-cfa4-426c-a4f9-30f0852ef08f" /> <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/f8c4366c-e72e-41ea-829e-9a1d07bd454e" />
 
+### Ejecución de análisis estático con LINT
+#### Configuración del entorno de LINT
+<img width="838" height="475" alt="image" src="https://github.com/user-attachments/assets/27d47bc1-cbe4-45bd-a895-761ea870236b" />
+
+#### Resultados de la ejecución:
+<img width="620" height="320" alt="image" src="https://github.com/user-attachments/assets/80a53a28-7628-4ad5-b92f-b3f2501d5c31" />
+
+***Inspection Results***
+
+Project Default profile  
+103 warnings  
+6 weak warnings  
+178 typos
+
+- Android Lint: Accessibility - 2 warnings
+- Android Lint: Correctness - 21 warnings
+- Android Lint: Internationalization - 28 warnings
+- Android Lint: Performance - 12 warnings
+- Android Lint: Productivity - 15 warnings
+- Android Lint: Security - 1 warning
+- JVM languages - 4 warnings
+- Java - 15 warnings
+- Kotlin - 5 warnings, 6 weak warnings
+- Proofreading - 178 typos
+
+Como se puede evidencia NO se evidenciaron errores críticos / graves para la corrección, lo cual demuestra implementación de buenas practicas en el desarrollo.
 
 ### Adicionalmente se dejaron los accesos para las otras actividades de los futuros sprint linkeados en la barra de navegación
 
