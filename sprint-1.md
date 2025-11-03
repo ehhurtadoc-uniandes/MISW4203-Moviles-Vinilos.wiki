@@ -11,6 +11,31 @@
 
 ---
 
+### Backlog a ejecutar durante el Sprint 1
+<img width="1122" height="888" alt="image" src="https://github.com/user-attachments/assets/2a5202a5-4153-4735-b420-7708f9432c27" />
+
+Link al tablero del repositorio: [Sprint 1](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/milestone/1)
+
+### Wireframes
+
+Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/design/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=0-1&t=nneC5enkCaYVsMYU-0)
+
+#### HU01 - Consultar catálogo de álbumes
+<img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/a8f93853-49f8-4477-b27a-242ab1e37ef2" /> 
+
+#### HU02 - Consultar la información detallada de un álbum 
+<img width="395" height="955" alt="image" src="https://github.com/user-attachments/assets/a3aa6ef5-c75d-4b86-97b7-c240fae9fe91" />  <img width="396" height="958" alt="image" src="https://github.com/user-attachments/assets/e0704f6e-41df-4fc0-a1be-866762549cc9" />
+
+---
+
+## Arquitectura
+En este apartado se describirá la estructura general del sistema, los componentes desarrollados en esta iteración y su interacción con otros módulos.  
+(Incluir diagramas o descripciones técnicas según corresponda.)
+
+
+
+---
+
 # Estrategia de pruebas (EP)
 
 ## 1. Contexto del Proyecto
@@ -208,6 +233,23 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 | Defectos corregidos            | 0       | No fue necesario aplicar correcciones (se realizaron durante el desarrollo). |
 | % de cumplimiento de objetivos | 100%    | Se cumplieron todos los objetivos funcionales, técnicos y de validación establecidos para el sprint. |
 
+### Screenshot de la implementación final del HU01 - Consultar catálogo de álbumes - Corriendo en el emulador de Android Studio
+
+<img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/229b8ab1-f0f0-40ff-a046-4978eea64671" />
+
+### Screenshot de la implementación final del HU02 - Consultar catálogo de álbumes - Corriendo en el emulador de Android Studio
+
+<img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/621fbc52-cfa4-426c-a4f9-30f0852ef08f" /> <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/f8c4366c-e72e-41ea-829e-9a1d07bd454e" />
+
+
+### Adicionalmente se dejaron los accesos para las otras actividades de los futuros sprint linkeados en la barra de navegación
+
+<img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/bc86434f-f5fc-4c89-8d2c-43ba5de3975d" />
+
+### Estructura del código generado para el final del Sprint 1:
+
+<img width="435" height="923" alt="image" src="https://github.com/user-attachments/assets/f63ecfd9-d87f-4e14-9239-e8c44543120e" />
+
 ### Conclusiones del Sprint
 - Las funcionalidades de catálogo y detalle de álbumes operan correctamente, cumpliendo los criterios de aceptación definidos.  
 - La cobertura de pruebas alcanzó el 100%, garantizando estabilidad y comportamiento esperado en los flujos principales.  
@@ -220,27 +262,6 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 |------|--------------------------------------------------|------------------|
 | HU01 | Consultar catálogo de álbumes                    | Sergio, Juan     |
 | HU02 | Consultar la información detallada de un álbum   | Edwin, Harold    |
-
-### Backlog a ejecutar durante el Sprint 1
-<img width="1122" height="888" alt="image" src="https://github.com/user-attachments/assets/2a5202a5-4153-4735-b420-7708f9432c27" />
-
-Link al tablero del repositorio: [Sprint 1](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/milestone/1)
-
-### 📷 Wireframes
-
-Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/design/E2HazRnwXOQlFKPmdF0jKM/Wireframe-Vinilos?node-id=0-1&t=nneC5enkCaYVsMYU-0)
-
-#### HU01 - Consultar catálogo de álbumes
-<img width="398" height="854" alt="image" src="https://github.com/user-attachments/assets/a8f93853-49f8-4477-b27a-242ab1e37ef2" /> 
-
-#### HU02 - Consultar la información detallada de un álbum 
-<img width="395" height="955" alt="image" src="https://github.com/user-attachments/assets/a3aa6ef5-c75d-4b86-97b7-c240fae9fe91" />  <img width="396" height="958" alt="image" src="https://github.com/user-attachments/assets/e0704f6e-41df-4fc0-a1be-866762549cc9" />
-
----
-
-## Arquitectura
-En este apartado se describirá la estructura general del sistema, los componentes desarrollados en esta iteración y su interacción con otros módulos.  
-(Incluir diagramas o descripciones técnicas según corresponda.)
 
 ---
 
