@@ -38,7 +38,7 @@
     - [Resumen de Ejecución](#resumen-de-ejecución)
     - [Cobertura de Pruebas](#cobertura-de-pruebas)
     - [Evidencias de la ejecución de la Estrategia de Pruebas y de las Pruebas E2E](#evidencias-de-la-ejecución-de-la-estrategia-de-pruebas-y-de-las-pruebas-e2e)
-  - [14. Resultados del Sprint](#14-resultados-del-sprint)
+  - [13. Resultados del Sprint](#14-resultados-del-sprint)
     - [Archivo APK instalable](#archivo-apk-instalable)
     - [Release del sprint 1](#release-del-sprint-1)
     - [Resumen del Sprint 1](#resumen-del-sprint-1)
@@ -301,7 +301,7 @@ Como se puede evidencia NO se evidenciaron errores críticos / graves para la co
 
 ---
 
-## 14. Resultados del Sprint
+## 13. Resultados del Sprint
 
 ### Archivo APK instalable
 
