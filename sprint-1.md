@@ -11,6 +11,45 @@
 
 ---
 
+## Tabla de Contenidos
+
+- [Sprint 1 - MISW4203-Moviles-Vinilos](#sprint-1---misw4203-moviles-vinilos)
+  - [Integrantes del equipo](#integrantes-del-equipo)
+  - [Backlog a ejecutar durante el Sprint 1](#backlog-a-ejecutar-durante-el-sprint-1)
+  - [Wireframes](#wireframes)
+- [Arquitectura](#arquitectura)
+  - [Diagrama de clases](#diagrama-de-clases)
+  - [Diagrama de paquetes](#diagrama-de-paquetes)
+  - [Diagrama de componentes](#diagrama-de-componentes)
+- [Estrategia de Pruebas (EP)](#estrategia-de-pruebas-ep)
+  - [1. Contexto del Proyecto](#1-contexto-del-proyecto)
+  - [2. Objetivos de la Estrategia de Pruebas](#2-objetivos-de-la-estrategia-de-pruebas)
+  - [3. Alcance de las Pruebas](#3-alcance-de-las-pruebas)
+  - [4. TNT – Técnicas, Niveles y Tipos de Pruebas](#4-tnt--técnicas-niveles-y-tipos-de-pruebas)
+  - [5. Distribución del Esfuerzo](#5-distribución-del-esfuerzo)
+  - [6. Recursos Disponibles](#6-recursos-disponibles)
+  - [7. Cronograma de Ejecución – Sprint 1 (2 semanas)](#7-cronograma-de-ejecución--sprint-1-2-semanas)
+  - [8. Productos Esperados](#8-productos-esperados)
+  - [9. Criterios de Aceptación](#9-criterios-de-aceptación)
+  - [10. Control y Monitoreo](#10-control-y-monitoreo)
+  - [11. Riesgos y Mitigación](#11-riesgos-y-mitigación)
+  - [12. Resultados de las Pruebas](#12-resultados-de-las-pruebas)
+    - [Escenarios de Prueba E2E por HU](#escenarios-de-prueba-e2e-creados-por-cada-hu)
+    - [Resumen de Ejecución](#resumen-de-ejecución)
+    - [Cobertura de Pruebas](#cobertura-de-pruebas)
+    - [Evidencias de la ejecución de la Estrategia de Pruebas y de las Pruebas E2E](#evidencias-de-la-ejecución-de-la-estrategia-de-pruebas-y-de-las-pruebas-e2e)
+  - [14. Resultados del Sprint](#14-resultados-del-sprint)
+    - [Archivo APK instalable](#archivo-apk-instalable)
+    - [Release del sprint 1](#release-del-sprint-1)
+    - [Resumen del Sprint 1](#resumen-del-sprint-1)
+    - [Screenshots y evidencias finales](#screenshot-de-la-implementación-final-del-hu01---consultar-catálogo-de-álbumes---corriendo-en-el-emulador-de-android-studio)
+    - [Conclusiones del Sprint](#conclusiones-del-sprint)
+- [Historias de Usuario de la Iteración](#historias-de-usuario-de-la-iteración)
+- [Reuniones](#reuniones)
+- [Retrospectiva](#retrospectiva)
+
+---
+
 ### Backlog a ejecutar durante el Sprint 1
 <img width="1122" height="888" alt="image" src="https://github.com/user-attachments/assets/2a5202a5-4153-4735-b420-7708f9432c27" />
 
