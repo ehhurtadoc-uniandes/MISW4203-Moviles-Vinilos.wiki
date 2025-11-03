@@ -264,6 +264,10 @@ Como se puede evidencia NO se evidenciaron errores críticos / graves para la co
 
 ## 14. Resultados del Sprint
 
+### Archivo APK instalable
+
+En el siguiente link se encuentra la [carpeta contenedora](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/tree/develop/APKs%20Release) que contiene los APK para este sprint y para los siguientes, el APK para este sprint es [Vinilos 1.0 APK](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/blob/develop/APKs%20Release/Vinilos_1.0.apk)
+
 ### Resumen del Sprint 1
 
 | Métrica                        | Valor   | Comentario  |
