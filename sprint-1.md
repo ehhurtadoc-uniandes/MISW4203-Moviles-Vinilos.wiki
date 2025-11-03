@@ -389,10 +389,14 @@ Por tanto, es una aplicación bastante ligera en cuanto a tamaño en disco.
 ---
 
 ## Reuniones
-Resumen de las reuniones realizadas durante el sprint, incluyendo avances y decisiones clave.  
-- **Reunión de planificación:**  
-- **Revisión intermedia:**  
-- **Retrospectiva anterior:**
+A continuación, se presentan los links a las reuniones del Sprint 1 (Semana 3 y 4)
+- Semana 3:
+   - Reunión Lunes: [Video Reunión Lunes Semana 3](https://uniandes-my.sharepoint.com/:v:/r/personal/sf_barreram1_uniandes_edu_co/Documents/4203/Semana%203/Reuni%C3%B3n%20Lunes%20W3%20-%20Moviles.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=uGwacp)
+   - Reunión Viernes: [Video Reunión Viernes Semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EUOv3dTpG9hFmuzIDWJQXRoBo4YMVNmcZTGAFFeS_vicBg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bJ8nDN)
+
+- Semana 4:
+   - Reunión Lunes: [Video Reunión Lunes Semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EU9G3QdHTg1Cgy3kXHKbjJYBiM-PJ0PEtBm9qPRxzxgBMQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NeiU5A)
+   - Reunión Domingo - Cierre Sprint - Retrospectiva Sprint 1: [Video Reunión Domingo Semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EXkU3NslQIRIk2nqhJ2w8CAB_RJfCGlQZFm22KMidAjMgQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=he4N7e)
 
 ---
 
