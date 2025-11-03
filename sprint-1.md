@@ -305,6 +305,8 @@ En el siguiente link se encuentra la [carpeta contenedora](https://github.com/eh
 #### Espacio ocupado en el celular
 ![WhatsApp Image 2025-11-02 at 10 03 11 PM](https://github.com/user-attachments/assets/e40417bd-5852-4157-8a4c-64d067069bab)
 
+**Se destaca que funciona en equipos moviles conectados a internet gracias a que el compañero Harold Bartolo instalo el backend en un servidor con dominio a internet el cual es [Dominio de Harold](https://vynils.khronomarket.com/), así el APK funciona en cualquier dispositivo conectado a internet como cualquier dispositivo en producción.**
+
 ---
 
 ### Estructura del código generado para el final del Sprint 1:
