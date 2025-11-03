@@ -29,10 +29,15 @@ Link a Figma creado: [Figma Navegable Vinilos](https://www.figma.com/design/E2Ha
 ---
 
 ## Arquitectura
-En este apartado se describirá la estructura general del sistema, los componentes desarrollados en esta iteración y su interacción con otros módulos.  
-(Incluir diagramas o descripciones técnicas según corresponda.)
 
+### Diagrama de clases
+<img alt="class_diagram drawio" src="https://github.com/user-attachments/assets/cf688a18-ab4f-43e4-951f-6b1835ebffcb" />
 
+### Diagrama de paquetes
+<img alt="package_diagram drawio" src="https://github.com/user-attachments/assets/6855ae49-9cab-41c4-a4ac-b7acd92402e3" />
+
+### Diagrama de componentes
+<img alt="component_diagram drawio" src="https://github.com/user-attachments/assets/868e8b91-6a11-4302-bfb8-a70d7dc0bece" />
 
 ---
 
