@@ -283,13 +283,29 @@ En el siguiente link se encuentra la [carpeta contenedora](https://github.com/eh
 
 <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/229b8ab1-f0f0-40ff-a046-4978eea64671" />
 
-### Screenshot de la implementación final del HU02 - Consultar catálogo de álbumes - Corriendo en el emulador de Android Studio
+### Screenshot de la implementación final del HU02 - Consultar la información detallada de un álbum - Corriendo en el emulador de Android Studio
 
 <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/621fbc52-cfa4-426c-a4f9-30f0852ef08f" /> <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/f8c4366c-e72e-41ea-829e-9a1d07bd454e" />
 
 ### Adicionalmente se dejaron los accesos para las otras actividades de los futuros sprint linkeados en la barra de navegación
 
 <img width="580" height="977" alt="image" src="https://github.com/user-attachments/assets/bc86434f-f5fc-4c89-8d2c-43ba5de3975d" />
+
+### Screenshot Corriendo en celular Sammsung S24 Ultra
+
+#### HU01 - Consultar catálogo de álbumes
+![WhatsApp Image 2025-11-02 at 10 01 05 PM](https://github.com/user-attachments/assets/8010dfab-656b-403a-8e4a-089d5984b972)
+
+#### HU02 - Consultar la información detallada de un álbum 
+![WhatsApp Image 2025-11-02 at 10 01 57 PM](https://github.com/user-attachments/assets/2173d291-e640-48df-8d55-561b3cfddf29) ![WhatsApp Image 2025-11-02 at 10 02 20 PM](https://github.com/user-attachments/assets/94252b9e-eb8c-4c8c-93cc-58d79991846d)
+
+#### Espacio para las futuras implementaciones
+![WhatsApp Image 2025-11-02 at 10 01 16 PM](https://github.com/user-attachments/assets/7066e53b-0db9-4445-beb9-0f2312e1ab14) ![WhatsApp Image 2025-11-02 at 10 01 28 PM](https://github.com/user-attachments/assets/8789031c-0983-4a27-afae-546948fc343a)
+
+#### Espacio ocupado en el celular
+![WhatsApp Image 2025-11-02 at 10 03 11 PM](https://github.com/user-attachments/assets/e40417bd-5852-4157-8a4c-64d067069bab)
+
+---
 
 ### Estructura del código generado para el final del Sprint 1:
 
