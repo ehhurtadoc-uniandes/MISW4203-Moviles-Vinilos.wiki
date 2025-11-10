@@ -48,6 +48,15 @@
 ---
 
 ### Backlog a ejecutar durante el Sprint 2
+
+Durante este segundo sprint se desarrollan las siguientes Historias de Usuario (HU):
+
+| HU | Descripción                                      | Asignados                     | Puntos de Historia |
+|----|--------------------------------------------------|-------------------------------|--------------------|
+| 03 | Consultar el listado de artistas                 | Sergio Barrera, Juan Restrepo | 5                  |
+| 04 | Consultar la información detallada de un artista | Edwin Hurtado                 | 5                  |
+| 05 | Consultar listado de coleccionistas              | Harold Bartolo                | 5                  |
+
 <img width="1127" height="1248" alt="image" src="https://github.com/user-attachments/assets/16415a26-e69c-4fe7-a0f6-202f595e8285" />
 
 Link al tablero del repositorio: [Sprint 2](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/milestone/2)
