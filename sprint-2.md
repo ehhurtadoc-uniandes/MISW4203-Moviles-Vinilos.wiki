@@ -264,8 +264,8 @@ A continuación, se presenta el link al release del Sprint 2 - [Release 2.0](htt
 ## Reuniones
 A continuación, se presentan los links a las reuniones del Sprint 2 (Semana 5 y 6)
 - Semana 5:
-   - Reunión Lunes: 
-   - Reunión Viernes: 
+   - Reunión Martes: [Video Reunión Martes Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EaWuu2Be4BlBuToWyCxwKVwBxcvP9An5NVlQ03Jz8U1gXA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UCdbFp)
+   - Reunión Domingo: [Video Reunión Domingo Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EUGQTqioS3pJtOy7NtYvIYcBhgUs6UErldoIKlU907M3pA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vXrZGb)
 
 - Semana 6:
    - Reunión Lunes:
