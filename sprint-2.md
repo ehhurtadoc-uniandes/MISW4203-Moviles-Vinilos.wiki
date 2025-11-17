@@ -228,6 +228,51 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 
 ### Escenarios de Prueba E2E creados por cada HU
 
+**HUs Sprint 1**
+
+#### HU01 – Consultar Catálogo de Álbumes
+
+| Nombre de la prueba                                              | Descripción      |
+|------------------------------------------------------------------|------------------|
+| `testConsultarCatalogoAlbums_ScrollEnLaLista`                    | Verifica que el usuario pueda desplazarse correctamente por la lista de álbumes sin errores de carga ni bloqueos. |
+| `testConsultarCatalogoAlbums_VerificaLayoutDeGrid`               | Comprueba que los álbumes se muestren en una cuadrícula (grid) con el diseño esperado. |
+| `testConsultarCatalogoAlbums_VerificaTituloEnBarraSuperior`      | Valida que la barra superior muestre el título correcto del catálogo de álbumes. |
+| `testConsultarCatalogoAlbums_VerificaQueTengaAlMenosUnAlbum`     | Asegura que el catálogo muestre al menos un álbum disponible al cargar la vista. |
+| `testConsultarCatalogoAlbums_RefreshPullToRefresh`               | Comprueba que la acción de “arrastrar para refrescar” actualice correctamente la lista de álbumes. |
+| `testConsultarCatalogoAlbums_NavegacionEntreSecciones`           | Valida que el usuario pueda moverse entre diferentes secciones o pestañas desde el catálogo. |
+| `testConsultarCatalogoAlbums_VerificaMenuNavegacionInferior`     | Verifica que el menú de navegación inferior se muestre y funcione correctamente en la vista del catálogo. |
+| `testConsultarCatalogoAlbums_VerificaQueSeVisualizenDatosDelAlbum` | Comprueba que cada tarjeta de álbum muestre la información esencial (nombre, artista, imagen). |
+| `testConsultarCatalogoAlbums_VerificaQueSeCargueLaListaDeAlbums` | Valida que la lista completa de álbumes se cargue correctamente desde la fuente de datos. |
+
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU01 [Resultados E2E HU01](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/ET_Uih17u1RKrt8khDKMj_oBcoIRHx_Ntgj5_Qm5EFUcrA?e=IvTD2W)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU01](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EWwTUjncYTBFn4YuZ8RuqTQBXrR5EE0cpjp8C-7OsBDGkw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BFp3ri)
+
+---
+
+#### HU02 – Consultar Detalle de un Álbum
+
+| Nombre de la prueba                                              | Descripción      |
+|------------------------------------------------------------------|------------------|
+| `testConsultarDetalleAlbum_VerificalnformacionBasicaDelAlbum`    | Verifica que los datos principales del álbum (nombre, artista, portada) se muestren correctamente. |
+| `testConsultarDetalleAlbum_VerificaTituloEnBarraSuperior`        | Comprueba que la barra superior del detalle muestre el título del álbum seleccionado. |
+| `testConsultarDetalleAlbum_NavegacionEntreVariosAlbumes`         | Valida que el usuario pueda navegar entre distintos álbumes sin errores en la transición. |
+| `testConsultarDetalleAlbum_VerificaSeccionDelnterpretes`         | Asegura que la sección de intérpretes o artistas asociados al álbum sea visible y correcta. |
+| `testConsultarDetalleAlbum_VerificaDescripcionYFechaLanzamiento` | Comprueba que la descripción del álbum y su fecha de lanzamiento se muestren adecuadamente. |
+| `testConsultarDetalleAlbum_RegresarALaLista`                     | Verifica que el usuario pueda regresar desde el detalle del álbum a la lista de catálogo sin fallos. |
+| `testConsultarDetalleAlbum_VerificaSeccionDePistas`              | Valida que la lista de canciones o pistas del álbum se cargue correctamente. |
+| `testConsultarDetalleAlbum_VerificaScrollEnDetalle`              | Comprueba que el desplazamiento vertical dentro del detalle funcione sin errores visuales. |
+| `testConsultarDetalleAlbum_NavegacionDesdeListaAlDetalle`        | Valida que al seleccionar un álbum en la lista se abra correctamente su vista detallada. |
+| `testConsultarDetalleAlbum_VerificaMenuNavegacionInferiorVisible` | Verifica que el menú de navegación inferior permanezca visible en la pantalla de detalle. |
+
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU02 [Resultados E2E HU02](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/EWBe7wUarvFBlE-FDUzu54sBIjcRXEHUJQOl0HC-MAR2Ww?e=v6whbh)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU02](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EY9utcKD_4RDvMmQoXFOJUEBOODQaAwQR55dX9-oR4ykcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9ssPfH)
+
+---
+
+**HUs Sprint 2**
+
 #### HU03 – Consultar el listado de artistas
 
 | Nombre de la prueba | Descripción |
@@ -246,6 +291,8 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 | `testConsultarListadoArtistas_NavegaASeccionArtistas` | Comprueba que al seleccionar la sección de artistas desde la navegación, se acceda correctamente a esta vista. |
 | `testConsultarListadoArtistas_VerificaNombreArtistaNoVacio` | Garantiza que el nombre de cada artista no esté vacío y se visualice adecuadamente. |
 
+---
+
 #### HU04 – Consultar la información detallada de un artista
 
 | Nombre de la prueba | Descripción |
@@ -263,6 +310,8 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 | `testConsultarListadoArtistas_VerificaMenuNavegacionInferior` | Valida que el menú de navegación inferior se muestre y funcione correctamente desde la sección de artistas. |
 | `testConsultarListadoArtistas_NavegaASeccionArtistas` | Comprueba que al seleccionar la sección de artistas desde la navegación, se acceda correctamente a esta vista. |
 | `testConsultarListadoArtistas_VerificaNombreArtistaNoVacio` | Garantiza que el nombre de cada artista no esté vacío y se visualice adecuadamente. |
+
+---
 
 #### HU05 – Consultar listado de coleccionistas
 
@@ -296,6 +345,24 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 - Defectos menores: 0  
 
 ### Evidencias de la ejecución de la Estrategia de Pruebas y de las Pruebas E2E
+
+**HUs del Sprint 1**
+
+- Capturas de pantalla de ejecución de las pruebas para la HU01 / Logs de consola / resultados de Espresso:
+<img width="1176" height="476" alt="image" src="https://github.com/user-attachments/assets/7ce7d6a3-fb14-4eed-8a22-dc86554f9ce0" />
+
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU01 [Resultados E2E HU01](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/ET_Uih17u1RKrt8khDKMj_oBcoIRHx_Ntgj5_Qm5EFUcrA?e=IvTD2W)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU01](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EWwTUjncYTBFn4YuZ8RuqTQBXrR5EE0cpjp8C-7OsBDGkw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BFp3ri)
+
+- Capturas de pantalla de ejecución de las pruebas para la HU02 / Logs de consola / resultados de Espresso:
+<img width="1204" height="476" alt="image" src="https://github.com/user-attachments/assets/6e029326-fca7-44f4-9606-a3164e77c08e" />
+
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU02 [Resultados E2E HU02](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/EWBe7wUarvFBlE-FDUzu54sBIjcRXEHUJQOl0HC-MAR2Ww?e=v6whbh)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU02](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EY9utcKD_4RDvMmQoXFOJUEBOODQaAwQR55dX9-oR4ykcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9ssPfH)
+
+**HUs del Sprint 2**
 
 - Capturas de pantalla de ejecución de las pruebas para la HU03/ Logs de consola / resultados de Espresso:
 <img width="1227" height="538" alt="image" src="https://github.com/user-attachments/assets/47284740-d967-4198-b2e4-f26b9c5e9c7e" />
