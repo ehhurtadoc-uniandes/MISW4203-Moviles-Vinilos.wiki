@@ -474,7 +474,7 @@ Como se puede evidencia NO se evidenciaron errores críticos / graves para la co
 
 ### Archivo APK instalable
 
-En el siguiente link se encuentra la [carpeta contenedora](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/tree/main/APKs%20Release) que contiene los APK para cada sprint, el APK para este sprint es **ESTAMOS EN CONSTRUCCIÓN**
+En el siguiente link se encuentra la [carpeta contenedora](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/tree/main/APKs%20Release) que contiene los APK para cada sprint, el APK para este sprint es [APK_2.0.APK](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/blob/main/APKs%20Release/Vinilos_2.0.apk)
 
 ### Release del sprint 2
 
