@@ -129,7 +129,7 @@ Validar y verificar el correcto funcionamiento de las funcionalidades desarrolla
 - Ejecutar pruebas E2E automatizadas utilizando Espresso / Kraken para simular interacciones reales del usuario.
 - Aplicar herramientas estáticas (LINT) para asegurar la calidad del código fuente, estructura, accesibilidad y cumplimiento de buenas prácticas Android.
 - Documentar resultados y trazabilidad entre HU, casos de prueba, defectos y resultados de ejecución.
-- Realizar análisis de desempeño mediante actividades de perfilamiento del aplicativo Android para identificar cuellos de botella y buscar optimizar tiempos de respuesta.
+- Realizar análisis de desempeño mediante actividades de perfilamiento del aplicativo Android en 03 celulares fisicos y 01 virtual.
 
 ---
 
@@ -385,6 +385,8 @@ A continuación, se presenta el link para acceder a los resultados de las prueba
 De la misma forma se generó el video de la ejecución de las pruebas E2E:  
 [Video ejecución E2E HU05](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQAnkAbT3EXnTbhwjCDFKVxLAeB0HrUbPgKfxX6zRR7MWjo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2RXkAB)
 
+----
+
 - Reporte Análisis de Desempeño / Perfilamiento del App
 
 Se realizó el perfilamiento del aplicativo desde Android Studio con el equipo simulado, el cual tiene Medium Phone API 36.1 / Android 16, para el cual obtuvimos los siguientes resultados del análisis de desempeño.
@@ -433,6 +435,59 @@ En las imágenes anterior podemos observar las peticiones a la red cuando se rea
 <img width="1920" height="1032" alt="Screenshot 2025-11-16 202555" src="https://github.com/user-attachments/assets/7873be81-7ae6-4920-8977-93d1ceb70be1" />
 
 En la imagen anterior podemos realizar la revisión del uso total de memoria RAM, identificando que de forma general lo que más consumo de memoria RAM implica en el aplicativo es las imágenes (Bitmap) las cuales son una estructura de datos que representa una imagen en memoria, compuesta por una matriz de píxeles (pixel map / bitmap), las cuales se presentan al usuario, seguido por los EmojiCompat (a veces lo verás escrito como EmojiCompact por error) la cual es una biblioteca de Android que permite que una aplicación muestre emojis actualizados incluso en dispositivos que no tienen soporte nativo para las versiones más recientes de Unicode.
+
+----
+
+**Perfilamiento mediante 03 celulares físicos**
+
+Para realizar este perfilamiento se realizó la ejecución y debug en los siguientes 03 equipos físicos:
+
+- Samsung S24 Ultra / samsung SM-S9228B / API level: 36.0-ext19
+- Xiaomi Redmi Note 13 / Xiaomi 23129RA5FL / API level: 35-ext19
+- Xiaomi Redmi Note 8 Pro / Xiaomi Redmi Note 8 Pro / API level: 30
+
+En estos dispositivos se realizó el análisis de desempeño, mediante la navegación manual de forma intensiva por todas las actividades y links, validando las siguientes características de desempeño durante la ejecución:
+
+- Uso de RAM total
+- Tiempo de respuesta peticiones red.
+
+A continuación, se presenta los resultados obtenidos con los distintos equipos físicos:
+
+#### Samsung S24 Ultra / samsung SM-S9228B / API level: 36.0-ext19
+
+<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/80abda47-c48a-4e0e-b708-201c1704d639" />
+
+<img width="1920" height="1032" alt="Screenshot 2025-11-17 004040" src="https://github.com/user-attachments/assets/a49f0a12-8df1-44c3-ba4e-80b821ca4c31" />
+
+<img width="1920" height="1032" alt="Screenshot 2025-11-17 004304" src="https://github.com/user-attachments/assets/4d7105cf-82a7-4781-8661-c5a4990b9941" />
+
+#### Xiaomi Redmi Note 13 / Xiaomi 23129RA5FL / API level: 35-ext19
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f5ea7241-4ed8-4c4c-a260-186ce1752f93" />
+
+<img width="1920" height="1032" alt="Screenshot 2025-11-17 004926" src="https://github.com/user-attachments/assets/30821dfd-5534-4cdb-a070-5c3900030691" />
+
+<img width="1920" height="1032" alt="Screenshot 2025-11-17 005154" src="https://github.com/user-attachments/assets/e34175a3-ec7b-43cf-9d14-4dcf8d812fc5" />
+
+#### Xiaomi Redmi Note 8 Pro / Xiaomi Redmi Note 8 Pro / API level: 30
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a5efc3e4-d616-4198-9f0e-342fe8053315" />
+
+<img width="1920" height="1032" alt="Screenshot 2025-11-17 010708" src="https://github.com/user-attachments/assets/6b21fafe-b84a-4d8a-b4a4-004e9ae8fe6e" />
+
+<img width="1920" height="1032" alt="Screenshot 2025-11-17 010816" src="https://github.com/user-attachments/assets/f26f6a3f-9aad-4689-9ad4-06555898d019" />
+
+A continuación, se presentan los datos obtenidos del perfilamiento de la aplicación en estas variables medidas:
+
+| Celular                  | RAM Usada   | Tiempo de respuesta en red | Observación |
+|--------------------------|-------------|----------------------------|-------------|
+| Samsung S24 Ultra        | 440 MB      | Min: 191 ms, Max: 661 ms   | Mayor consumo de RAM, mayor fluidez en la navegación del usuario |
+| Xiaomi Redmi Note 13     | 415 MB      | No fue posible obtener info | A pesar de tener activado debug no permitió obtener los datos de uso de red |
+| Xiaomi Redmi Note 8 Pro  | 250 MB      | Min: 111 ms, Max: 560ms    | Menor consumo de RAM, bastante fluido |
+
+Es posible que el consumo bajo de RAM en el dispositivo Xiaomi Redmi Note 8 Pro se deba a la versión del API level que tiene, dado que esta 05 niveles por detrás de los otros dispositivos.
+
+----
 
 - Reporte de LINT.  
 
@@ -491,6 +546,7 @@ A continuación, se presenta el link al release del Sprint 2 - [Release 2.0](htt
 | Análisis de Desempeño          | 5 / 5   | Se realizó mediante la perfilación del desempeño del App, usando Live Telemetry, Track Memory Consumption, Capture System Activities (System Trace), App Inspection - Connection View y Analyze Memory Usage |
 | Defectos detectados            | 0       | No se registraron defectos críticos ni menores durante la ejecución. |
 | Defectos corregidos            | 0       | No fue necesario aplicar correcciones (se realizaron durante el desarrollo). |
+| Perfilamiento celulares        | 3/3     | Se realizo perfilamiento en 03 celulares físicos. |
 | % de cumplimiento de objetivos | 100%    | Se cumplieron todos los objetivos funcionales, técnicos y de validación establecidos para el sprint. |
 
 #### Implementación final de la HU03 - Consultar el listado de artistas
@@ -532,13 +588,14 @@ Por tanto, es una aplicación bastante ligera en cuanto a tamaño en disco.
 
 ### Conclusiones del Sprint 2
 
-- Las funcionalidades de catálogo y detalle de álbumes operan correctamente, cumpliendo los criterios de aceptación definidos.  
+- Las funcionalidades establecidas para el sprint 2 se cumplieron mediante el cumpliendo de todos los criterios de aceptación definidos.  
 - Se identifico mediante el perfilamiento del aplicativo que el mayor consumo de RAM es generado por las imágenes que se presentan al usuario.
 - Se identifico mediante el perfilamiento que el aplicativo tiene un consumo mínimo de red para consultas al backend, y en promedio estas peticiones se responden en 200ms lo cual favorece la navegación fluida al usuario.
 - La cobertura de pruebas alcanzó el 100%, garantizando estabilidad y comportamiento esperado en los flujos principales.  
 - El uso de Espresso permitió validar eficazmente la navegación, renderización y consistencia visual en dispositivos Android.  
-- No se presentaron defectos, lo que refleja una adecuada integración entre el desarrollo, pruebas y documentación técnica.  
-- El equipo mantuvo un ritmo estable, completando los 10 sub-issues planificados dentro del tiempo estimado del sprint (2 semanas).  
+- No se presentaron defectos críticos, lo que refleja una adecuada integración entre el desarrollo, pruebas y documentación técnica.  
+- El equipo mantuvo un ritmo estable, completando los 15 sub-issues planificados dentro del tiempo estimado del sprint (2 semanas).  
+- El uso de celulares físicos permite validar el funcionamiento y la interfaz del usuario ya con equipos físicos, validando el perfilamiento del dispositivo, identificando posibles excesos de consumo en RAM, demora en peticiones en red, etc.
 
 ---
 
