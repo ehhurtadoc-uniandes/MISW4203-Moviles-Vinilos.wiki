@@ -99,11 +99,11 @@ Vinilos Móviles es una aplicación que permite al usuario explorar un catálogo
 
 Durante este segundo sprint se desarrollan las siguientes Historias de Usuario (HU):
 
-| HU | Descripción                                      | Asignados                     | Puntos de Historia |
-|----|--------------------------------------------------|-------------------------------|--------------------|
-| 03 | Consultar el listado de artistas                 | Sergio Barrera, Juan Restrepo | 5                  |
-| 04 | Consultar la información detallada de un artista | Edwin Hurtado                 | 5                  |
-| 05 | Consultar listado de coleccionistas              | Harold Bartolo                | 5                  |
+| HU | Descripción                                      | Asignados                     | Puntos de Historia | Descripcion de la HU   |
+|----|--------------------------------------------------|-------------------------------|--------------------|------------------------|
+| 03 | Consultar el listado de artistas                 | Sergio Barrera, Juan Restrepo | 5                  | Permite al usuario ver el listado de artistas disponibles en una tabla ordenada y clara, mostrando una foto del artista y una breve descripción para facilitar la navegación y selección. La HU asegura también la correcta navegación hacia y desde las diferentes secciones del aplicativo. |
+| 04 | Consultar la información detallada de un artista | Edwin Hurtado                 | 5                  | Permite al usuario visualizar toda la información detallada de un artista específico, incluyendo su biografía, premios y álbumes asociados. La HU asegura también la correcta navegación hacia y desde la lista de artistas, así como entre las diferentes secciones del detalle. |
+| 05 | Consultar listado de coleccionistas              | Harold Bartolo                | 5                  | Permite al usuario acceder al listado completo de coleccionistas registrados en la aplicación mediante una tabla ordenada y clara, mostrando una breve descripción para facilitar la navegación y selección. La HU asegura también la correcta navegación hacia y desde las diferentes secciones del aplicativo. |
 
 Por tanto, se tendrán un total de 05 Historias de Usuario (HU) para ejecutar las pruebas así:
 
@@ -333,13 +333,15 @@ De la misma forma se generó este video de la ejecución de las pruebas E2E: [Vi
 
 | HU   | Total de Pruebas | Exitosas | Fallidas | Observaciones |
 |------|------------------|----------|----------|----------------|
+| HU01 | 9                | 9        | 0        | Todas las pruebas de catálogo son ejecutadas correctamente; interfaz y navegación verificadas. |
+| HU02 | 10               | 10       | 0        | Las pruebas del detalle del álbum se ejecutaron sin errores; validaciones de contenido y navegación exitosas. |
 | HU03 | 13               | 13       | 0        | Todas las pruebas de catálogo son ejecutadas correctamente; interfaz y navegación verificadas. |
 | HU04 | 14               | 14       | 0        | Las pruebas del detalle del artista se ejecutaron sin errores; validaciones de contenido y navegación exitosas. |
 | HU05 | 11               | 11       | 0        | Todas las pruebas de catálogo de coleccionistas son ejecutadas correctamente; interfaz y navegación verificadas. |
 
 ### Cobertura de Pruebas
 
-- Total de casos ejecutados: 38  
+- Total de casos ejecutados: 57 
 - Porcentaje de éxito: 100%  
 - Defectos críticos detectados: 0  
 - Defectos menores: 0  
@@ -493,7 +495,7 @@ A continuación, se presenta el link al release del Sprint 2 - [Release 2.0](htt
 | HU completadas                 | 3 / 3   | Ambas historias de usuario (HU03, HU04 y HU05) fueron completadas en su totalidad. |
 | Sub-issues completadas         | 15 / 15 | Cada HU se dividió en 5 sub-issues: interfaz gráfica, modelo, view model, pruebas y documentación; todas finalizadas. |
 | Fixes de errores               | 2 / 2   | Creadas para aplicar el patrón repository correctamente en el app. |
-| Casos de prueba ejecutados     | 38      | Total de pruebas E2E ejecutadas en Espresso. |
+| Casos de prueba ejecutados     | 57      | Total de pruebas E2E ejecutadas en Espresso de las HUs del Sprint 1 y 2 |
 | Análisis de Desempeño          | 5 / 5   | Se realizó mediante la perfilación del desempeño del App, usando Live Telemetry, Track Memory Consumption, Capture System Activities (System Trace), App Inspection - Connection View y Analyze Memory Usage |
 | Defectos detectados            | 0       | No se registraron defectos críticos ni menores durante la ejecución. |
 | Defectos corregidos            | 0       | No fue necesario aplicar correcciones (se realizaron durante el desarrollo). |
