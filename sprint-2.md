@@ -558,8 +558,8 @@ A continuación, se presentan los links a las reuniones del Sprint 2 (Semana 5 y
    - Reunión Domingo: [Video Reunión Domingo Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EUGQTqioS3pJtOy7NtYvIYcBhgUs6UErldoIKlU907M3pA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vXrZGb)
 
 - Semana 6:
-   - Reunión Lunes:
-   - Reunión Domingo - Cierre Sprint - Retrospectiva Sprint 2: 
+   - Reunión Lunes: [Video Reunión Lunes Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQDDkM3NQnI3QYEgPHRQc6IFAaMOeoLg2wGl-NRKUfdcyME?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OJ9bAw)
+   - Reunión Domingo - Cierre Sprint - Retrospectiva Sprint 2: [Video Reunión Domingo Semana 6 - Cierre Sprint 2](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQDVy95fZoZeRL4QT5sc7ZwiAUUft4QnHEgUEbAFG4Uyp-I?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7W4klu)
 
 ---
 
