@@ -328,7 +328,7 @@ De la misma forma se generó el video de la ejecución de las pruebas E2E:
 
 Se realizó el perfilamiento del aplicativo desde Android Studio con el equipo simulado, el cual tiene Medium Phone API 36.1 / Android 16, para el cual obtuvimos los siguientes resultados del análisis de desempeño.
 
-**Ejecución de Live Telemtry**
+**Ejecución de Live Telemetry**
 <img width="1920" height="1032" alt="Screenshot 2025-11-16 195712" src="https://github.com/user-attachments/assets/c4e9a2bb-5302-46ee-a9a8-486e5d3ffbd6" />
 
 <img width="1920" height="1032" alt="Screenshot 2025-11-16 195725" src="https://github.com/user-attachments/assets/eb61b132-01d3-479d-a817-4faa5d585d1c" />
@@ -424,9 +424,10 @@ A continuación, se presenta el link al release del Sprint 2 - [Release 2.0](htt
 | Métrica                        | Valor   | Comentario  |
 |--------------------------------|---------|-------------|
 | HU completadas                 | 3 / 3   | Ambas historias de usuario (HU03, HU04 y HU05) fueron completadas en su totalidad. |
-| Sub-issues completadas         | 10 / 10 | Cada HU se dividió en 5 sub-issues: interfaz gráfica, modelo, view model, pruebas y documentación; todas finalizadas. |
+| Sub-issues completadas         | 15 / 15 | Cada HU se dividió en 5 sub-issues: interfaz gráfica, modelo, view model, pruebas y documentación; todas finalizadas. |
 | Fixes de errores               | 2 / 2   | Creadas para aplicar el patrón repository correctamente en el app. |
-| Casos de prueba ejecutados     | XX      | Total de pruebas E2E ejecutadas en Espresso. |
+| Casos de prueba ejecutados     | 38      | Total de pruebas E2E ejecutadas en Espresso. |
+| Análisis de Desempeño          | 5 / 5   | Se realizó mediante la perfilación del desempeño del App, usando Live Telemetry, Track Memory Consumption, Capture System Activities (System Trace), App Inspection - Connection View y Analyze Memory Usage |
 | Defectos detectados            | 0       | No se registraron defectos críticos ni menores durante la ejecución. |
 | Defectos corregidos            | 0       | No fue necesario aplicar correcciones (se realizaron durante el desarrollo). |
 | % de cumplimiento de objetivos | 100%    | Se cumplieron todos los objetivos funcionales, técnicos y de validación establecidos para el sprint. |
