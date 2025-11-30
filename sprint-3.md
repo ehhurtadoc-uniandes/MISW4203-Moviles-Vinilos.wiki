@@ -615,6 +615,29 @@ Esta sección de accesibilidad, la cual presenta el antes y después de las mejo
 
 [Sección de Accesibilidad](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/wiki/A11Y)
 
+### Micro optimizaciones aplicadas en el Sprint 3
+
+Durante el desarrollo se implementaron diferentes estrategias orientadas a mejorar el rendimiento, la eficiencia en el consumo de recursos y la experiencia del usuario. A continuación se describen los mecanismos aplicados:
+
+#### 1. Caché de Datos
+Se almacena temporalmente información previamente consultada en memoria, con el fin de:
+- Evitar solicitudes redundantes al servidor.
+- Reducir la latencia percibida por el usuario.
+- Minimizar el consumo de red al reutilizar datos ya obtenidos.
+
+#### 2. Caché de Imágenes
+Con el objetivo de optimizar el uso de red y memoria, se implementó un sistema de caché que:
+- Evita descargar la misma imagen múltiples veces.
+- Almacena imágenes tanto en RAM como en disco, permitiendo cargas más rápidas.
+- Reduce el tiempo de renderizado en listas e interfaces con alto contenido visual.
+
+#### 3. Implementación de Corrutinas
+Las corrutinas permiten manejar operaciones asíncronas de manera declarativa y eficiente. Su adopción proporciona beneficios como:
+- Escritura de código asíncrono con un estilo secuencial y más legible.
+- Eliminación de callbacks anidados (callback hell).
+- Evitar el bloqueo del hilo principal, manteniendo la UI fluida.
+- Manejo más seguro y sencillo de hilos sin gestión manual.
+
 ### Archivo APK instalable
 
 En el siguiente link se encuentra la [carpeta contenedora](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/tree/main/APKs%20Release) que contiene los APK para cada sprint, el APK para este sprint es [APK_3.0.APK](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/blob/main/APKs%20Release/Vinilos_3.0.apk)
