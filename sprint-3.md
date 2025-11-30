@@ -101,7 +101,7 @@ Durante este segundo sprint se desarrollan las siguientes Historias de Usuario (
 | 07 | Asociar tracks con un álbum                          | Edwin Hurtado                 | 5                  | Permite al usuario realizar la asociación de una canción con un album deseado. La HU asegura también la correcta navegación hacia y desde la lista de artistas, así como entre las diferentes secciones del detalle. |
 | 08 | Comentar un álbum                                    | Harold Bartolo                | 5                  | Permite al usuario agregar un comentario a un álbum para posteriormente visualizarlo en el álbum. La HU asegura también la correcta navegación hacia y desde las diferentes secciones del aplicativo. |
 
-Por tanto, se tendrán un total de 05 Historias de Usuario (HU) para ejecutar las pruebas así:
+Por tanto, se tendrán un total de 08 Historias de Usuario (HU) (Aplicación Completa) para ejecutar las pruebas así:
 
 | HU | Descripción                                         | Asignados                     | Puntos de Historia |
 |----|-----------------------------------------------------|-------------------------------|--------------------|
@@ -129,6 +129,7 @@ Validar y verificar el correcto funcionamiento de las funcionalidades desarrolla
 - Aplicar herramientas estáticas (LINT) para asegurar la calidad del código fuente, estructura, accesibilidad y cumplimiento de buenas prácticas Android.
 - Documentar resultados y trazabilidad entre HU, casos de prueba, defectos y resultados de ejecución.
 - Realizar análisis de desempeño mediante actividades de perfilamiento del aplicativo Android en 03 celulares fisicos y 01 virtual.
+- Evaluar el desempeño de la aplicación mediante perfilamiento en tiempo real de CPU, RAM y consumo de red, para identificar y prevenir cuellos de botella o degradaciones de rendimiento.
 
 ---
 
@@ -138,7 +139,8 @@ Validar y verificar el correcto funcionamiento de las funcionalidades desarrolla
   - Ejecución de pruebas automatizadas con Espresso.  
   - Validación de navegación entre vistas, carga de datos y visualización de información. 
   - Validación estática del código fuente con LINT.  
-  - Análisis de desempeño para las HU de Sprints 1, 2 y 3.
+  - Análisis de desempeño de la aplicación mediante Perfilamiento del App
+  - Análisis de desempeño para el total de las HU desarrolladas en los Sprints 1, 2 y 3 / aplicación completa.
 
 - Excluye:
   - Pruebas unitarias (bajo nivel) o de integración.  
@@ -151,6 +153,7 @@ Validar y verificar el correcto funcionamiento de las funcionalidades desarrolla
 
 | Nivel      | Tipo                   | Técnica                      | Objetivo |
 |------------|------------------------|------------------------------|----------|
+| Sistema    | Funcional / Caja Negra | Perfilamiento del App        | Validar el comportamiento integral de la app desde la perspectiva del usuario final y generar un análisis de desempeño de la aplicación durante este proceso. |
 | Sistema    | Funcional / Caja Negra | Pruebas E2E con Espresso     | Validar el comportamiento integral de la app desde la perspectiva del usuario final. |
 | Sistema    | Estática               | LINT                         | Verificar el cumplimiento de estándares de código Android y aplicación de buenas prácticas de programación. |
 | Aceptación | Funcional / Caja Negra | Escenarios de aceptación E2E | Confirmar que cada HU cumplen los criterios de aceptación del producto. |
@@ -162,7 +165,8 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 
 | Nivel de Prueba | Técnica                | Porcentaje de Esfuerzo | Observaciones                                                           |
 |-----------------|------------------------|------------------------|-------------------------------------------------------------------------|
-| Sistema         | E2E con Espresso       | 80%                    | Pruebas automatizadas que cubren todos los escenarios definidos por HU. |
+| Sistema         | Perfilamiento del App  | 10%                    | Pruebas realizadas de forma manual con 03 equipos físicos y 1 virtual.  |
+| Sistema         | E2E con Espresso       | 70%                    | Pruebas automatizadas que cubren todos los escenarios definidos por HU. |
 | Sistema         | LINT (estática)        | 10%                    | Validación del código fuente antes de la integración final.             |
 | Aceptación      | Validación final de HU | 10%                    | Confirmación del cumplimiento de los criterios de aceptación.           |
 
@@ -174,6 +178,7 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 |-----------------|----------------------------------------------------|----------------------------------|
 | Humanos         | 4 desarrolladores (2 por HU + soporte entre pares) | Ejecución local, sin QA dedicado |
 | Computacionales | Equipos locales con Android Studio y emuladores    | Sin infraestructura cloud        |
+| Computacionales | 03 Equipos locales / Celulares con Android         | Ejecución manual de las pruebas  |
 | Económicos      | No aplica                                          | Ejecución y análisis local       |
 
 **El compañero Harold Bartolo realizó la instalación de un servidor en la Web con el BackEnd entregado, de forma que la app se puede instalar en dispositivos móviles y mediante conexión a internet se puede realizar la ejecución del App sin problema.**
@@ -324,7 +329,60 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 
 **HUs Sprint 3**
 
-**EN CONSTRUCCIÓN #TODO**
+#### HU06 – Consultar detalle de coleccionista
+
+| Nombre de la prueba | Descripción |
+|---------------------|-------------|
+| `testConsultarDetalleColeccionista_NavegacionDesdeListaAlDetalle` | Valida que desde la lista de coleccionistas se pueda abrir correctamente el detalle de un coleccionista. |
+| `testConsultarDetalleColeccionista_RegresarALaLista` | Verifica que el usuario pueda regresar a la lista de coleccionistas desde la pantalla de detalle. |
+| `testConsultarDetalleColeccionista_VerificaInformacionBasicaDelColeccionista` | Comprueba que se muestre correctamente la información básica del coleccionista (nombre, imagen, etc.). |
+| `testConsultarDetalleColeccionista_VerificaTituloEnBarraSuperior` | Valida que la barra superior muestre el título correspondiente a la vista de detalle del coleccionista. |
+| `testConsultarDetalleColeccionista_VerificaScrollEnDetalle` | Verifica que la vista permita desplazarse correctamente por todo el detalle del coleccionista. |
+| `testConsultarDetalleColeccionista_VerificaSeccionDeComentarios` | Comprueba que la sección de comentarios esté visible y correctamente presentada en el detalle. |
+| `testConsultarDetalleColeccionista_VerificaDatosDeComentarios` | Valida que los comentarios asociados al coleccionista muestren contenido válido y no vacío. |
+| `testConsultarDetalleColeccionista_VerificaSeccionDeArtistasFavoritos` | Verifica que exista la sección de artistas favoritos dentro del detalle. |
+| `testConsultarDetalleColeccionista_VerificaDatosDeArtistasFavoritos` | Comprueba que los datos de los artistas favoritos se muestren completos y correctamente. |
+| `testConsultarDetalleColeccionista_VerificaSeccionDeAlbumesEnColeccion` | Valida que la vista incluya la sección de álbumes pertenecientes a la colección del coleccionista. |
+| `testConsultarDetalleColeccionista_VerificaDatosDeAlbumesEnColeccion` | Comprueba que los álbumes del coleccionista muestren información válida y completa. |
+| `testConsultarDetalleColeccionista_NavegacionEntreVariosColeccionistas` | Verifica que el usuario pueda navegar correctamente entre los detalles de distintos coleccionistas. |
+| `testConsultarDetalleColeccionista_VerificaMenuNavegacionInferiorVisible` | Valida que el menú de navegación inferior sea visible y funcional en la pantalla de detalle. |
+
+---
+
+#### HU07 – Asociar track con álbum
+
+| Nombre de la prueba | Descripción |
+|---------------------|-------------|
+| `testAsociarTrack_NavegacionDesdeDetalleAlbumAFormulario` | Verifica que desde el detalle del álbum se pueda acceder correctamente al formulario para asociar un track. |
+| `testAsociarTrack_VerificaCamposDelFormulario` | Comprueba que el formulario muestre todos los campos necesarios para asociar un track. |
+| `testAsociarTrack_IngresarNombrePista` | Valida que el campo de nombre permita ingresar correctamente el nombre de la pista. |
+| `testAsociarTrack_IngresarDuracion` | Verifica que el usuario pueda ingresar una duración válida para la pista. |
+| `testAsociarTrack_VerificaFormatoIndicador` | Comprueba que el indicador de formato de duración se muestre correctamente. |
+| `testAsociarTrack_FormularioCompleto` | Valida que el formulario sea considerado completo cuando todos los campos requeridos han sido diligenciados. |
+| `testAsociarTrack_BotonAsociarVisible` | Verifica que el botón para asociar el track sea visible y accesible en la vista del formulario. |
+| `testAsociarTrack_VerificaInformacionAlbumSeleccionado` | Comprueba que se muestre de forma adecuada la información del álbum al cual se asociará el track. |
+| `testAsociarTrack_RegresarAlDetalle` | Valida que el usuario pueda regresar correctamente al detalle del álbum desde el formulario. |
+| `testAsociarTrack_VerificaMenuNavegacionInferior` | Verifica que el menú inferior de navegación sea visible y funcional durante el proceso de asociación de tracks. |
+
+---
+
+#### HU08 – Comentar álbum
+
+| Nombre de la prueba | Descripción |
+|---------------------|-------------|
+| `testComentarAlbum_VerificaBotonAgregarEnDetalleAlbum` | Verifica que en el detalle del álbum esté visible el botón para agregar un comentario. |
+| `testComentarAlbum_NavegacionDesdeDetalleAlbumAFormulario` | Comprueba que desde el detalle del álbum se pueda navegar correctamente al formulario de comentarios. |
+| `testComentarAlbum_VerificaCamposDelFormulario` | Valida que el formulario muestre todos los campos necesarios para ingresar un comentario. |
+| `testComentarAlbum_IngresarDescripcion` | Verifica que el usuario pueda ingresar correctamente la descripción del comentario. |
+| `testComentarAlbum_SeleccionarCalificacion` | Comprueba que el usuario pueda seleccionar una calificación válida para el álbum. |
+| `testComentarAlbum_VerificaSpinnerColeccionistas` | Verifica que el formulario permita seleccionar un coleccionista asociado al comentario mediante un spinner. |
+| `testComentarAlbum_VerificaEtiquetasDelFormulario` | Comprueba que las etiquetas de cada campo del formulario se muestren correctamente. |
+| `testComentarAlbum_FormularioCompleto` | Valida que el formulario sea considerado completo cuando todos los campos requeridos están diligenciados. |
+| `testComentarAlbum_BotonAgregarVisible` | Verifica que el botón para agregar el comentario sea visible y accesible en la vista del formulario. |
+| `testComentarAlbum_VerificaInformacionAlbumSeleccionado` | Comprueba que se muestre correctamente la información del álbum al cual se agregará el comentario. |
+| `testComentarAlbum_RegresarAlDetalle` | Valida que el usuario pueda regresar al detalle del álbum desde el formulario de comentarios. |
+| `testComentarAlbum_VerificaTituloEnBarraSuperior` | Verifica que la barra superior muestre el título adecuado para la vista de comentarios. |
+| `testComentarAlbum_VerificaMenuNavegacionInferior` | Comprueba que el menú inferior de navegación sea visible y funcional dentro del formulario de comentarios. |
 
 ### Resumen de Ejecución
 
@@ -335,15 +393,16 @@ Dado que este sprint tiene una duración de 2 semanas, la distribución de esfue
 | HU03 | 13               | 13       | 0        | Todas las pruebas de catálogo son ejecutadas correctamente; interfaz y navegación verificadas. |
 | HU04 | 14               | 14       | 0        | Las pruebas del detalle del artista se ejecutaron sin errores; validaciones de contenido y navegación exitosas. |
 | HU05 | 11               | 11       | 0        | Todas las pruebas de catálogo de coleccionistas son ejecutadas correctamente; interfaz y navegación verificadas. |
-
-**EN CONSTRUCCIÓN #TODO**
+| HU06 | 13               | 13       | 0        | Todas las pruebas del detalle del coleccionista fueron exitosas; navegación, secciones y datos validados correctamente. |
+| HU07 | 10               | 10       | 0        | El flujo de asociación de tracks funciona correctamente; formulario, validaciones y navegación sin errores. |
+| HU08 | 13               | 13       | 0        | El proceso de comentar álbum opera sin fallas; formulario, selección, navegación y elementos UI verificados. |
 
 ### Cobertura de Pruebas
 
-- Total de casos ejecutados: **EN CONSTRUCCIÓN #TODO** 
-- Porcentaje de éxito: **EN CONSTRUCCIÓN #TODO** 
-- Defectos críticos detectados: **EN CONSTRUCCIÓN #TODO**  
-- Defectos menores: **EN CONSTRUCCIÓN #TODO**  
+- Total de casos ejecutados: 93
+- Porcentaje de éxito: 100%
+- Defectos críticos detectados: 0 
+- Defectos menores: 0
 
 ### Evidencias de la ejecución de la Estrategia de Pruebas y de las Pruebas E2E
 
@@ -362,6 +421,8 @@ De la misma forma se generó este video de la ejecución de las pruebas E2E: [Vi
 A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU02 [Resultados E2E HU02](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/EWBe7wUarvFBlE-FDUzu54sBIjcRXEHUJQOl0HC-MAR2Ww?e=v6whbh)
 
 De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU02](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/EY9utcKD_4RDvMmQoXFOJUEBOODQaAwQR55dX9-oR4ykcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9ssPfH)
+
+---
 
 **HUs del Sprint 2**
 
@@ -392,10 +453,30 @@ A continuación, se presenta el link para acceder a los resultados de las prueba
 De la misma forma se generó el video de la ejecución de las pruebas E2E:  
 [Video ejecución E2E HU05](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQAnkAbT3EXnTbhwjCDFKVxLAeB0HrUbPgKfxX6zRR7MWjo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2RXkAB)
 
-----
+---
 
-**SPRINT 3**
-**EN CONSTRUCCIÓN #TODO**
+**HUs del Sprint 3**
+
+- Capturas de pantalla de ejecución de las pruebas para la HU06 / Logs de consola / resultados de Espresso:
+<img width="1176" height="559" alt="Test Results - HU006ConsultarDetalleColeccionistaTest" src="https://github.com/user-attachments/assets/49d168ee-ed04-4247-b1e4-e1a4c7e0522b" />
+
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU06 [Resultados E2E HU06](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/IQBKFal7Y7ezQJgT8zTKW_7RASm5ROb33f8lY691NTbR32M?e=7bWfwB)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU06](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQAXuRU1ZM7iRqEOi_uOkukXAd7fHFhO-fwrWMr1yNXttU0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hzssCF)
+
+- Capturas de pantalla de ejecución de las pruebas para la HU07 / Logs de consola / resultados de Espresso:
+<img width="1144" height="491" alt="Test Results - HU007AsociarTrackConAlbumTest" src="https://github.com/user-attachments/assets/d6b3b327-234a-4ee2-b958-c7e413a1aae7" />
+
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU07 [Resultados E2E HU07](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/IQDCXL8Zi80zSpcyg4TJ7JoqAR4PsMloqUrtO6msWYyDLVI?e=OuWQNx)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU07](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQBbEfrMGKURT64QSP_VXbu3ARDPyvyTHmHU0trlKlBuRsM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8CgFOD)
+
+- Capturas de pantalla de ejecución de las pruebas para la HU08 / Logs de consola / resultados de Espresso:
+<img width="1163" height="553" alt="Test Results - HU008ComentarAlbumTest" src="https://github.com/user-attachments/assets/d86223df-ae2a-4257-8359-efce8dbde779" />
+
+A continuación, se presenta el link para acceder a los resultados de las pruebas de la HU08 [Resultados E2E HU07](https://uniandes-my.sharepoint.com/:u:/g/personal/sf_barreram1_uniandes_edu_co/IQD8874IgSgRTar2hxFWsqHzAbAP1XYEuLtwSYupCP0b2y8?e=wVUKRB)
+
+De la misma forma se generó este video de la ejecución de las pruebas E2E: [Video ejecución E2E HU08](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQDhtB56djovTpHG4IQ2mms9ATyzuL3euQ9lfzrGuvFbxu4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cAsbvN)
 
 ----
 
@@ -494,19 +575,46 @@ Es posible que el consumo bajo de RAM en el dispositivo Xiaomi Redmi Note 8 Pro 
 - Reporte de LINT.  
 
 #### Configuración del entorno de LINT
-<img width="659" height="373" alt="image" src="https://github.com/user-attachments/assets/56c13ca3-edfe-49ee-a1c8-cd63fbbb31d8" />
+<img width="592" height="373" alt="image" src="https://github.com/user-attachments/assets/5854a708-331f-4261-8534-db39a1cbda17" />
 
 #### Resultados de la ejecución:
 
-**EN CONSTRUCCIÓN #TODO**
+<img width="760" height="357" alt="image" src="https://github.com/user-attachments/assets/5165c28f-1169-4de5-a52d-cbf0e8d00f87" />
 
 **Inspection Results**
 
-**EN CONSTRUCCIÓN #TODO**
+Inspection Results ‘Project Default’ profile: 26 errors · 249 warnings · 16 weak warnings · 1,316 typos
+
+Android Lint: Accessibility: 3 warnings
+Android Lint: Correctness: 26 errors · 21 warnings
+Android Lint: Internationalization: 72 warnings
+Android Lint: Performance: 37 warnings
+Android Lint: Productivity: 15 warnings
+Android Lint: Security: 1 warning
+Gradle: 27 warnings
+JVM languages: 4 warnings
+Java: 40 warnings
+Kotlin: 26 warnings · 16 weak warnings
+Markdown: 3 warnings
+Proofreading: 1,316 typos
+
+Realizando revisión de los 26 errores detectados se evidencia:
+
+<img width="1845" height="831" alt="image" src="https://github.com/user-attachments/assets/268dd254-e122-4ae8-b4e3-f8dc13025ea8" />
+
+Todos los errores son por no tener una traducción a lenguaje español en strings.xml de las palabras usadas, por tanto, no son considerados errores críticos que afecten el uso del aplicativo.
+
+Como se puede evidencia NO se evidenciaron errores críticos / graves para la corrección, lo cual demuestra implementación de buenas prácticas en el desarrollo.
 
 ---
 
 ## Resultados del Sprint
+
+### Accesibilidad
+
+Esta sección de accesibilidad, la cual presenta el antes y después de las mejoras implementadas en el proyecto en el ámbito de accesibilidad.
+
+[Sección de Accesibilidad](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/wiki/A11Y)
 
 ### Archivo APK instalable
 
@@ -516,58 +624,78 @@ En el siguiente link se encuentra la [carpeta contenedora](https://github.com/eh
 
 A continuación, se presenta el link al release del Sprint 3 - [Release 3.0](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/releases/tag/3.0.0), el cual contiene el código, pruebas, APK y resultados del desarrollo del Sprint 3.
 
-**EN CONSTRUCCIÓN #TODO**
-
 ### Resumen del Sprint 3
-
-**EN CONSTRUCCIÓN #TODO**
 
 | Métrica                        | Valor   | Comentario  |
 |--------------------------------|---------|-------------|
 | HU completadas                 | 3 / 3   | Ambas historias de usuario (HU03, HU04 y HU05) fueron completadas en su totalidad. |
 | Sub-issues completadas         | 15 / 15 | Cada HU se dividió en 5 sub-issues: interfaz gráfica, modelo, view model, pruebas y documentación; todas finalizadas. |
-| Fixes de errores               | 2 / 2   | Creadas para aplicar el patrón repository correctamente en el app. |
-| Casos de prueba ejecutados     | 57      | Total de pruebas E2E ejecutadas en Espresso de las HUs del Sprint 1 y 2 |
+| Fixes de errores               | 2 / 2   | Creadas para aplicar las micro optimizaciones al app y ediciones de accesibilidad. |
+| Casos de prueba Sprint 3       | 26 / 26 | Total de pruebas E2E ejecutadas en Espresso de las HUs del Sprint 3 |
+| Casos de prueba ejecutados     | 93      | Total de pruebas E2E ejecutadas en Espresso de las HUs del Sprint 1, 2 y 3 / Aplicación completa |
 | Análisis de Desempeño          | 5 / 5   | Se realizó mediante la perfilación del desempeño del App, usando Live Telemetry, Track Memory Consumption, Capture System Activities (System Trace), App Inspection - Connection View y Analyze Memory Usage |
 | Defectos detectados            | 0       | No se registraron defectos críticos ni menores durante la ejecución. |
 | Defectos corregidos            | 0       | No fue necesario aplicar correcciones (se realizaron durante el desarrollo). |
 | Perfilamiento celulares        | 3/3     | Se realizo perfilamiento en 03 celulares físicos. |
 | % de cumplimiento de objetivos | 100%    | Se cumplieron todos los objetivos funcionales, técnicos y de validación establecidos para el sprint. |
 
-#### Implementación final de las HU en un equipo mobil
+#### Implementación final de la HU06 - Consultar la información detallada de coleccionista
 
-**EN CONSTRUCCIÓN #TODO**
+<img width="398" height="885" alt="image" src="https://github.com/user-attachments/assets/0ab8517c-d018-4b90-90dd-ccb12f678f21" />
 
-**Se destaca que funciona en equipos moviles fisicos conectados a internet gracias a que el compañero Harold Bartolo instalo el backend en un servidor con dominio a internet el cual es [Dominio de Harold](https://vynils.khronomarket.com/), así el APK funciona en cualquier dispositivo conectado a internet como cualquier dispositivo en producción.**
+#### Implementación final de la HU07 - Asociar tracks con un álbum
+
+Botón agregado en los álbumes para agregarles un track:
+<img width="402" height="889" alt="image" src="https://github.com/user-attachments/assets/389d329e-9064-4006-b1f8-d7cc8037ec1e" />
+
+Ventana que genera:
+<img width="402" height="887" alt="image" src="https://github.com/user-attachments/assets/e3a2e1c6-b1c9-4c20-ab6d-15660c72c791" />
+
+#### Implementación final de la HU08 - Comentar un álbum
+
+Botón agregado en los álbumes para agregar un comentario:
+<img width="906" height="892" alt="image" src="https://github.com/user-attachments/assets/c7b1229f-8be6-445a-9e35-ebfd24786719" />
+
+Ventana que genera:
+<img width="400" height="887" alt="image" src="https://github.com/user-attachments/assets/236a52d9-bfc0-4f9f-853c-ad41cb740740" />
+
+**Se destaca que funciona en equipos móviles físicos conectados a internet gracias a que el compañero Harold Bartolo instalo el backend en un servidor con dominio a internet el cual es [Dominio de Harold](https://vynils.khronomarket.com/), así el APK funciona en cualquier dispositivo conectado a internet como cualquier dispositivo en producción, compartiendo la información que se genera desde el app en cualquier lugar.**
 
 ---
 
 ### Estructura del código generado para el final del Sprint 3:
 
-**EN CONSTRUCCIÓN #TODO**
+<img width="376" height="956" alt="image" src="https://github.com/user-attachments/assets/58557bcf-63d2-4db0-96f2-c317578686dd" />
 
 ### Información del App desde el Emulador
 
-**EN CONSTRUCCIÓN #TODO**
+<img width="400" height="888" alt="image" src="https://github.com/user-attachments/assets/e35bb49b-17dc-42d5-9d56-5d9bf29832d4" />
 
-Se evidencia que el App Vinilos ocupa XX.XX MB de espacio en disco del celular.
+Se evidencia que el App Vinilos ocupa 19.35 MB de espacio en disco del celular.
 
 La descripción de este peso es:
 
-- App Size: XX MB
-- User Data: XX kB
-- Cache: XX MB
-- Total: XX MB
+- App Size: 14.31 MB
+- User Data: 53.25 kB
+- Cache: 4.98 MB
+- Total: 19.35 MB
 
 Por tanto, es una aplicación bastante ligera en cuanto a tamaño en disco.
 
 ### Conclusiones del Sprint 3
 
-**EN CONSTRUCCIÓN #TODO**
+- Las funcionalidades definidas para el Sprint 3 fueron implementadas exitosamente, cumpliendo con todos los criterios de aceptación establecidos para las nuevas HU, fortaleciendo la interacción del usuario con los módulos de colección, pistas y comentarios.
+- Las pruebas asociadas a las nuevas HU (HU06, HU07 y HU08) alcanzaron un 100% de éxito, garantizando que los flujos de navegación, formularios, validaciones, renderización de información y consistencia visual funcionan conforme a lo esperado en escenarios reales.
+- El proceso de accesibilidad se adiciono al proyecto, lo que incrementa la inclusividad del aplicativo y sienta la base para cumplir futuros requisitos de accesibilidad WCAG.
+- La integración de funcionalidades de interacción avanzada —como el formulario de comentarios, la asociación de tracks y la navegación entre coleccionistas— demostró estabilidad y coherencia con el diseño de la aplicación, sin introducir defectos críticos durante las pruebas.
+- El perfilamiento del rendimiento se mantuvo como parte del proceso de validación en dispositivos físicos, confirmando que el comportamiento de la aplicación sigue siendo estable en memoria, CPU y red, incluso con las nuevas vistas y componentes agregados.
+- El uso continuo de Espresso permitió una validación sólida de vistas complejas, asegurando que la navegación entre formularios, listas y detalles de entidades se mantenga fluida y sin regresiones visuales o funcionales.
+- El trabajo colaborativo del equipo permitió completar las HU planificadas dentro del ciclo del sprint, manteniendo un ritmo estable de desarrollo, asegurando la calidad técnica y fortaleciendo la documentación del sistema.
 
 ---
 
 ## Historias de Usuario de la Iteración
+
 | HU   | Descripción                                            | Responsables  |
 |------|--------------------------------------------------------|---------------|
 | HU06 | Consultar la información detallada de coleccionista    | Sergio, Juan  |
@@ -583,8 +711,8 @@ A continuación, se presentan los links a las reuniones del Sprint 3 (Semana 7 y
    - Reunión Domingo: [Video Reunión Domingo Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQBhrwUFlYBiSL_oMZY0X1o8AY2Y_lQdS8PwbGSKwHD2gKo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eHynsm)
 
 - Semana 8:
-   - Reunión Lunes: [Video Reunión Lunes Semana 8](XXXX)
-   - Reunión Domingo - Cierre Sprint - Retrospectiva Sprint 3: [Video Reunión Domingo Semana 8 - Cierre Sprint 3](XXXX)
+   - Reunión Lunes: [Video Reunión Lunes Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQA4_0FIvpkqToRz5LtOKV08AdBHFqGjG1ikAcPCIMXSu7M?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YLXi86)
+   - Reunión Sabado - Cierre Sprint - Sprint 3: [Video Reunión Sabado Semana 8 - Cierre Sprint 3](https://uniandes-my.sharepoint.com/:v:/g/personal/sf_barreram1_uniandes_edu_co/IQB0xU7QlvkLSb2QRchPIqRSAWIb7HIlywSpb6Uwuj0nLFk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ABiM9O)
 
 ---
 
@@ -607,6 +735,4 @@ Durante esta actividad, analizaremos nuestro desempeño y clasificaremos nuestra
 Esta retrospectiva busca generar un espacio abierto, participativo y constructivo, donde todas las voces sean escuchadas.  
 Más que identificar problemas, el propósito es acordar mejoras reales y sostenibles que impulsen el crecimiento del equipo.
 
-### Resultados retrospectiva Sprint 3
-
-**ESTAMOS EN CONTRUCCIÓN**
+### Resultados retrospectiva Sprint 3 [Resultados retrospectiva Sprint 3](https://miro.com/app/board/uXjVJilSIUk=/)
