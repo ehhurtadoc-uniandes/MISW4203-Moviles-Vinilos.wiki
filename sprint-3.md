@@ -643,6 +643,31 @@ Las corrutinas permiten manejar operaciones asíncronas de manera declarativa y 
 - Evitar el bloqueo del hilo principal, manteniendo la UI fluida.
 - Manejo más seguro y sencillo de hilos sin gestión manual.
 
+### Grafico de velocidad (Burn up chart)
+
+La siguiente gráfica "Burn Up" representa el avance acumulado del proyecto durante los sprints 1,2 y 3. Este tipo de gráfica permite visualizar, de forma simultánea:
+
+- La cantidad total de trabajo planificado (línea verde – Open).
+- El avance real del trabajo completado (línea morada – Completed).
+
+<img width="1035" height="789" alt="image" src="https://github.com/user-attachments/assets/202640fc-8642-4303-885b-9ffab7876c90" />
+
+#### Interpretación de la gráfica
+
+- La línea verde se mantiene estable alrededor de los 50 puntos (08 HUs cada uno con 05 sub issues = 48 issues) durante casi todo el periodo, lo que indica que el alcance del proyecto permaneció constante (Solo se agregaron algunos issues de fixes y micro optimizaciones).
+- La línea morada muestra incrementos por bloques, lo que refleja la entrega progresiva de funcionalidades a lo largo de los sprints.
+- Se observan distintos incrementos significativos, correspondiente al cierre de tareas iniciales de los Sprints 1 y 2, dado que era cuando el equipo enfocaba los esfuerzos en realizar sus labores al inicio del proyecto / se tenia poca experiencia y requeríamos más tiempo para el desarrollo.
+- Finalmente, desde el 23 de noviembre hasta el 29 de noviembre, la línea morada asciende de forma continua, indicando la finalización de las HU del Sprint 3 (HU06, HU07, HU08) y las mejoras de accesibilidad de forma más progresiva.
+
+#### Conclusiones a partir del Burn Up Chart
+
+- El equipo mostró un avance sostenido y predecible, sin estancamientos prolongados.
+- No hubo incrementos bruscos del alcance, lo que permitió mantener la planificación estable.
+- El flujo de trabajo evidencia que los tres sprints se cerraron dentro de los tiempos definidos.
+- La finalización progresiva de tareas indica una buena distribución de carga y un ritmo controlado de desarrollo.
+- Se evidencio una madures del equipo hacia el final del proyecto, ya que se realizaban las tareas con mayor tiempo antes de la fecha final.
+- Se tuvo menos novedades del personal del equipo en las últimas semanas, dado que en las primeras semanas algunos compañeros tuvieron novedades personales y debían realizar los incrementos al final de las semanas.
+
 ### Archivo APK instalable
 
 En el siguiente link se encuentra la [carpeta contenedora](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/tree/main/APKs%20Release) que contiene los APK para cada sprint, el APK para este sprint es [APK_3.0.APK](https://github.com/ehhurtadoc-uniandes/MISW4203-Moviles-Vinilos/blob/main/APKs%20Release/Vinilos_3.0.apk)
