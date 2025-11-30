@@ -549,28 +549,43 @@ A continuación, se presenta los resultados obtenidos con los distintos equipos 
 
 #### Samsung S24 Ultra / samsung SM-S9228B / API level: 36.0-ext19
 
-<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/80abda47-c48a-4e0e-b708-201c1704d639" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cf25dcec-2594-4cda-9858-c2d18fc956a4" />
+
+<img width="1912" height="1031" alt="image" src="https://github.com/user-attachments/assets/ae1af296-57d3-4574-bcd5-f30d0785098b" />
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/164432fb-9072-4abe-8468-d98e09d4f13f" />
 
 #### Xiaomi Redmi Note 13 / Xiaomi 23129RA5FL / API level: 35-ext19
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f5ea7241-4ed8-4c4c-a260-186ce1752f93" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c67c3eb4-6795-419a-bffa-bfddcafa13d8" />
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/cbb2f215-3aad-428f-900f-40aa8092b5d4" />
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/17d1a9df-a8d4-4683-97ac-bd9f71fafaa6" />
+
+Pdta: Por alguna razón esta vez sí permitió realizar el debug de la capa de red, ya que para el sprint 2 no fue posible.
 
 #### Xiaomi Redmi Note 8 Pro / Xiaomi Redmi Note 8 Pro / API level: 30
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a5efc3e4-d616-4198-9f0e-342fe8053315" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/888187be-3cdd-4950-a635-4554675b96a5" />
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/d57932bd-26e2-46a2-bf05-8dc8f26a494d" />
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/3608cfaf-516e-4710-a1fb-6812ca4ebdcf" />
 
 A continuación, se presentan los datos obtenidos del perfilamiento de la aplicación en estas variables medidas:
 
 | Celular                  | RAM Usada   | Tiempo de respuesta en red | Observación |
 |--------------------------|-------------|----------------------------|-------------|
-| Samsung S24 Ultra        | 425 MB      | Min: 191 ms, Max: 430 ms   | Mayor consumo de RAM, mayor fluidez en la navegación del usuario |
-| Xiaomi Redmi Note 13     | 438 MB      | No fue posible obtener info | A pesar de tener activado debug no permitió obtener los datos de uso de red |
-| Xiaomi Redmi Note 8 Pro  | 225 MB      | Min: 111 ms, Max: 385ms    | Menor consumo de RAM, bastante fluido |
+| Samsung S24 Ultra        | 415 MB      | Min: 191 ms, Max: 497 ms   | Mayor consumo de RAM, mayor fluidez en la navegación del usuario |
+| Xiaomi Redmi Note 13     | 350 MB      | Min: 127 ms, Max: 388 ms   | Consumo medio de RAM, fluido, la primera carga toma su tiempo, después el cache hace su magia |
+| Xiaomi Redmi Note 8 Pro  | 272 MB      | Min: 202 ms, Max: 475ms    | Menor consumo de RAM, bastante fluido |
 
 En comparación con los datos obtenidos durante el sprint anterior, se evidencio:
 
-- El consumo de RAM mantuvo en los mismos valores, o cercado a los anteriormente obtenidos en el Sprint 2, a pesar, que se agregaron nuevas funcionalidades - Esto puede ser también gracias a las micro optimizaciones implementadas.
-- La latencia en red redujo bastante, y se tuvo mayor fluides en la carga (sobre todo después de la 1ra) de las imágenes y el contenido de las distinta secciones - Esto puede ser también gracias a las micro optimizaciones implementadas.
+- El consumo de RAM en el dispositivo Xiaomi Redmi Note 8 Pro, mantiene bastante por debajo del consumo de los otros dispositivos, posiblemente porque posee una ROM modificada de Xiaomi, además presenta bastante fluidez en la carga de contenidos y navegación durante el uso de la app, comparable con el Samsung a pesar de que es un dispositivo antiguo y el otro es gama alta actual, un factor a tener en cuenta puede ser la tarjeta de video que poseen estos dispositivos, donde el peor es el Xiaomi Note 13, quien a pesar de ser más nuevo que el otro Xiaomi posee menor HW en este apartado (Tema para otra discusión de perfilación).
+- El consumo de RAM redujo bastante en los 03 dispositivos físicos en este sprint, comparado con los valores anteriormente obtenidos en el Sprint 2, a pesar de que se agregaron nuevas funcionalidades - Esto es gracias a las micro optimizaciones implementadas en manejo de RAM.
+- El uso de cache permitió una mayor fluidez en las distintas ventanas de la aplicación, a pesar de que la latencia en red se mantuvo por los mismos valores, pero se tuvo mayor fluides en la carga (Después de la primera carga) de las imágenes y el contenido de las distinta secciones - Esto es también gracias a las micro optimizaciones implementadas en cache.
 
 Es posible que el consumo bajo de RAM en el dispositivo Xiaomi Redmi Note 8 Pro se deba a la versión del API level que tiene, dado que esta 05 niveles por detrás de los otros dispositivos.
 
