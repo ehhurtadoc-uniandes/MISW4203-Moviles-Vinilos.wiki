@@ -647,17 +647,21 @@ A continuación, se presenta el link al release del Sprint 3 - [Release 3.0](htt
 #### Implementación final de la HU07 - Asociar tracks con un álbum
 
 Botón agregado en los álbumes para agregarles un track:
+
 <img width="402" height="889" alt="image" src="https://github.com/user-attachments/assets/389d329e-9064-4006-b1f8-d7cc8037ec1e" />
 
 Ventana que genera:
+
 <img width="402" height="887" alt="image" src="https://github.com/user-attachments/assets/e3a2e1c6-b1c9-4c20-ab6d-15660c72c791" />
 
 #### Implementación final de la HU08 - Comentar un álbum
 
 Botón agregado en los álbumes para agregar un comentario:
+
 <img width="906" height="892" alt="image" src="https://github.com/user-attachments/assets/c7b1229f-8be6-445a-9e35-ebfd24786719" />
 
 Ventana que genera:
+
 <img width="400" height="887" alt="image" src="https://github.com/user-attachments/assets/236a52d9-bfc0-4f9f-853c-ad41cb740740" />
 
 **Se destaca que funciona en equipos móviles físicos conectados a internet gracias a que el compañero Harold Bartolo instalo el backend en un servidor con dominio a internet el cual es [Dominio de Harold](https://vynils.khronomarket.com/), así el APK funciona en cualquier dispositivo conectado a internet como cualquier dispositivo en producción, compartiendo la información que se genera desde el app en cualquier lugar.**
