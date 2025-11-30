@@ -13,33 +13,34 @@
 
 ## Tabla de Contenidos
 
-- [Sprint 3 - MISW4203-Moviles-Vinilos](#sprint-3---misw4203-moviles-vinilos)  
-  - [Integrantes del equipo](#integrantes-del-equipo)  
-  - [Backlog a ejecutar durante el Sprint 3](#backlog-a-ejecutar-durante-el-sprint-3)  
-  - [Wireframes](#wireframes)  
-  - [Arquitectura](#arquitectura)  
-    - [Diagrama de clases](#diagrama-de-clases)  
-    - [Diagrama de paquetes](#diagrama-de-paquetes)  
-    - [Diagrama de componentes](#diagrama-de-componentes)  
-  - [Estrategia de pruebas (EP)](#estrategia-de-pruebas-ep)  
-    - [1. Contexto del Proyecto](#1-contexto-del-proyecto)  
-    - [2. Objetivos de la Estrategia de Pruebas](#2-objetivos-de-la-estrategia-de-pruebas)  
-    - [3. Alcance de las Pruebas](#3-alcance-de-las-pruebas)  
-    - [4. TNT – Técnicas, Niveles y Tipos de Pruebas](#4-tnt--técnicas-niveles-y-tipos-de-pruebas)  
-    - [5. Distribución del Esfuerzo](#5-distribución-del-esfuerzo)  
-    - [6. Recursos Disponibles](#6-recursos-disponibles)  
-    - [7. Cronograma de Ejecución – Sprint 2 (2 semanas)](#7-cronograma-de-ejecución--sprint-2-2-semanas)  
-    - [8. Productos Esperados](#8-productos-esperados)  
-    - [9. Criterios de Aceptación](#9-criterios-de-aceptación)  
-    - [10. Control y Monitoreo](#10-control-y-monitoreo)  
-    - [11. Riesgos y Mitigación](#11-riesgos-y-mitigación)  
-    - [12. Resultados de las Pruebas](#12-resultados-de-las-pruebas)  
-  - [Resultados del Sprint](#resultados-del-sprint)  
-  - [Historias de Usuario de la Iteración](#historias-de-usuario-de-la-iteración)  
-  - [Reuniones](#reuniones)  
-  - [Retrospectiva](#retrospectiva)  
-    - [Retrospectiva DAKI - Inception W6](#retrospectiva-daki---inception-w6)
-    - [Resultados retrospectiva Sprint 2](#resultados-retrospectiva--sprint-2)
+- [Sprint 3 - MISW4203-Moviles-Vinilos](#sprint-3---misw4203-moviles-vinilos)
+  - [Integrantes del equipo](#integrantes-del-equipo)
+  - [Tabla de Contenidos](#tabla-de-contenidos)
+  - [Backlog a ejecutar durante el Sprint 3](#backlog-a-ejecutar-durante-el-sprint-3)
+  - [Wireframes](#wireframes)
+  - [Arquitectura](#arquitectura)
+    - [Diagrama de clases](#diagrama-de-clases)
+    - [Diagrama de paquetes](#diagrama-de-paquetes)
+    - [Diagrama de componentes](#diagrama-de-componentes)
+  - [Estrategia de pruebas (EP)](#estrategia-de-pruebas-ep)
+    - [1. Contexto del Proyecto](#1-contexto-del-proyecto)
+    - [2. Objetivos de la Estrategia de Pruebas](#2-objetivos-de-la-estrategia-de-pruebas)
+    - [3. Alcance de las Pruebas](#3-alcance-de-las-pruebas)
+    - [4. TNT – Técnicas, Niveles y Tipos de Pruebas](#4-tnt--técnicas-niveles-y-tipos-de-pruebas)
+    - [5. Distribución del Esfuerzo](#5-distribución-del-esfuerzo)
+    - [6. Recursos Disponibles](#6-recursos-disponibles)
+    - [7. Cronograma de Ejecución – Sprint 3 (2 semanas)](#7-cronograma-de-ejecución--sprint-3-2-semanas)
+    - [8. Productos Esperados](#8-productos-esperados)
+    - [9. Criterios de Aceptación](#9-criterios-de-aceptación)
+    - [10. Control y Monitoreo](#10-control-y-monitoreo)
+    - [11. Riesgos y Mitigación](#11-riesgos-y-mitigación)
+    - [12. Resultados de las Pruebas](#12-resultados-de-las-pruebas)
+  - [Resultados del Sprint](#resultados-del-sprint)
+  - [Historias de Usuario de la Iteración](#historias-de-usuario-de-la-iteración)
+  - [Reuniones](#reuniones)
+  - [Retrospectiva](#retrospectiva)
+    - [Retrospectiva DAKI - Inception W8](#retrospectiva-daki---inception-w8)
+    - [Resultados retrospectiva Sprint 3](#resultados-retrospectiva-sprint-3)
 
 ---
 
@@ -718,7 +719,7 @@ A continuación, se presentan los links a las reuniones del Sprint 3 (Semana 7 y
 
 ## Retrospectiva
 
-### Retrospectiva DAKI - Inception W6
+### Retrospectiva DAKI - Inception W8
 
 La retrospectiva **DAKI** (Drop, Add, Keep, Improve) es una herramienta que nos permite reflexionar de manera estructurada sobre cómo estamos trabajando y qué podemos hacer para mejorar.  
 El objetivo principal es aprender de la experiencia reciente y definir acciones concretas que nos ayuden a ser más eficientes, colaborativos y efectivos como equipo.
