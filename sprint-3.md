@@ -549,15 +549,15 @@ A continuación, se presenta los resultados obtenidos con los distintos equipos 
 
 #### Samsung S24 Ultra / samsung SM-S9228B / API level: 36.0-ext19
 
-**EN CONSTRUCCIÓN #TODO**
+<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/80abda47-c48a-4e0e-b708-201c1704d639" />
 
 #### Xiaomi Redmi Note 13 / Xiaomi 23129RA5FL / API level: 35-ext19
 
-**EN CONSTRUCCIÓN #TODO**
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f5ea7241-4ed8-4c4c-a260-186ce1752f93" />
 
 #### Xiaomi Redmi Note 8 Pro / Xiaomi Redmi Note 8 Pro / API level: 30
 
-**EN CONSTRUCCIÓN #TODO**
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a5efc3e4-d616-4198-9f0e-342fe8053315" />
 
 A continuación, se presentan los datos obtenidos del perfilamiento de la aplicación en estas variables medidas:
 
@@ -568,8 +568,6 @@ A continuación, se presentan los datos obtenidos del perfilamiento de la aplica
 | Xiaomi Redmi Note 8 Pro  | 250 MB      | Min: 111 ms, Max: 560ms    | Menor consumo de RAM, bastante fluido |
 
 Es posible que el consumo bajo de RAM en el dispositivo Xiaomi Redmi Note 8 Pro se deba a la versión del API level que tiene, dado que esta 05 niveles por detrás de los otros dispositivos.
-
-**EN CONSTRUCCIÓN #TODO**
 
 ----
 
