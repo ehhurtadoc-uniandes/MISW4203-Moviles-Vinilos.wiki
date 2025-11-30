@@ -563,9 +563,14 @@ A continuación, se presentan los datos obtenidos del perfilamiento de la aplica
 
 | Celular                  | RAM Usada   | Tiempo de respuesta en red | Observación |
 |--------------------------|-------------|----------------------------|-------------|
-| Samsung S24 Ultra        | 440 MB      | Min: 191 ms, Max: 661 ms   | Mayor consumo de RAM, mayor fluidez en la navegación del usuario |
-| Xiaomi Redmi Note 13     | 415 MB      | No fue posible obtener info | A pesar de tener activado debug no permitió obtener los datos de uso de red |
-| Xiaomi Redmi Note 8 Pro  | 250 MB      | Min: 111 ms, Max: 560ms    | Menor consumo de RAM, bastante fluido |
+| Samsung S24 Ultra        | 425 MB      | Min: 191 ms, Max: 430 ms   | Mayor consumo de RAM, mayor fluidez en la navegación del usuario |
+| Xiaomi Redmi Note 13     | 438 MB      | No fue posible obtener info | A pesar de tener activado debug no permitió obtener los datos de uso de red |
+| Xiaomi Redmi Note 8 Pro  | 225 MB      | Min: 111 ms, Max: 385ms    | Menor consumo de RAM, bastante fluido |
+
+En comparación con los datos obtenidos durante el sprint anterior, se evidencio:
+
+- El consumo de RAM mantuvo en los mismos valores, o cercado a los anteriormente obtenidos en el Sprint 2, a pesar, que se agregaron nuevas funcionalidades - Esto puede ser también gracias a las micro optimizaciones implementadas.
+- La latencia en red redujo bastante, y se tuvo mayor fluides en la carga (sobre todo después de la 1ra) de las imágenes y el contenido de las distinta secciones - Esto puede ser también gracias a las micro optimizaciones implementadas.
 
 Es posible que el consumo bajo de RAM en el dispositivo Xiaomi Redmi Note 8 Pro se deba a la versión del API level que tiene, dado que esta 05 niveles por detrás de los otros dispositivos.
 
