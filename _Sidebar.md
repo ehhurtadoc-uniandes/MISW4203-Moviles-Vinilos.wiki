@@ -14,7 +14,7 @@
 
 ### Sprint 3
 * [Sprint 3](sprint-3)
-* [Accesibilidad](accesibilidad)
+* [Accesibilidad](A11Y)
 
 ### Enlaces
 * [Backlog](https://github.com/users/ehhurtadoc-uniandes/projects/1/views/1)
